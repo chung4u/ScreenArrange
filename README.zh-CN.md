@@ -1,0 +1,38 @@
+<p align="center"><img src="images/icon.png" width="96" alt=""></p>
+<h1 align="center">ScreenArrange</h1>
+<p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg"><strong>下载 1.0 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
+
+**适用于 Apple 芯片 Mac · macOS 13 及以上 · 本地签名，未经 Apple 公证**
+
+<p align="center"><img src="images/panel.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
+
+## 横屏办公，竖屏阅读
+
+平时把外屏放在 MacBook 右边，阅读长文时把外屏转为竖向、移到左边。提前保存两套方案，之后点一下方案卡片，就能让桌面方向和鼠标跨屏路径与桌上的屏幕位置一致。
+
+- **创建方案**　点击「+」，拖动屏幕、指定主屏并保存。拖动卡片可调整顺序。
+- **连接外屏**　接入后选择匹配的方案，也可以勾选下次自动使用。选择窗默认 10 秒后隐藏，鼠标悬停时暂停。
+- **试用与恢复**　手动试用新布局或分辨率时，按回车保留，按 Esc 恢复。默认 10 秒未确认自动恢复，最短可设置为 5 秒。
+- **调节亮度**　鼠标移到目标屏幕后按亮度键，按住 Shift 微调。按住 Option 拖动亮度条，同步调节各屏。
+- **切换分辨率**　点击数值，分别查看 HiDPI 和标准模式。常用档位可加星收藏，拖动滑块时才显示刻度。
+
+## 安装与权限
+
+1. 下载并打开 DMG，将 ScreenArrange 拖入「应用程序」。
+2. 启动后，在菜单栏点击双屏图标。
+3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
+
+本版本使用本地签名。若 macOS 阻止首次启动，请先核对 [SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg.sha256)。确认信任下载来源后，可在「隐私与安全性」中选择「仍要打开」（若系统提供该选项）。覆盖更新后可能需要重新授权辅助功能。
+
+## 兼容性
+
+外屏硬件亮度调节需要显示器和连接链路支持 DDC/CI，无法控制硬件时可使用软件调暗。旋转和 HiDPI 档位取决于设备与系统。可选的「增强 HiDPI」需管理员授权写入显示器配置，可能需要重新连接或重启，无法保证特定档位可用。
+
+界面可跟随系统，也可在偏好设置中指定简体中文、繁体中文、英语、日语、韩语、德语、法语、西班牙语或巴西葡萄牙语。
+
+## 反馈
+
+欢迎[提交问题和建议](https://github.com/chung4u/ScreenArrange/issues)。请附上系统版本、Mac 型号、显示器型号及连接方式，截图前请遮挡个人信息。
+
+ScreenArrange 为闭源应用。此仓库仅用于产品介绍、图片和安装包发布。GitHub 自动生成的源码压缩包仅含公开文档和图片。

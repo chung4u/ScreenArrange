@@ -1,0 +1,38 @@
+<p align="center"><img src="images/icon.png" width="96" alt=""></p>
+<h1 align="center">ScreenArrange</h1>
+<p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg"><strong>Download 1.0 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
+
+**macOS 13 or later · Apple silicon only · Locally signed, not notarized by Apple**
+
+<p align="center"><img src="images/panel.png" width="301" alt="Menu bar controls for two displays"> &nbsp; <img src="images/arrival.png" width="420" alt="Choose Desk or Portrait when a display connects"></p>
+
+## From desk to portrait in one click
+
+Keep your notebook on the left for everyday work. Turn your external monitor upright for reading, then select **Portrait** to move it to the left and rotate the desktop. ScreenArrange remembers the arrangement you save for each setup.
+
+- **Save a layout.** Choose **+**, drag the screens into place, set the main display and save. Drag layout cards to reorder them.
+- **Reconnect a monitor.** Choose a matching layout or let ScreenArrange reuse your selection next time. The chooser hides after 10 seconds and pauses while you hover.
+- **Try a change.** For a manual layout or resolution trial, press Return to keep it or Esc to restore. By default, the previous setup returns after 10 seconds without confirmation.
+- **Control brightness.** Point at a screen and use the brightness keys. Hold Shift for smaller steps. Option-drag a brightness slider to adjust all displays together.
+- **Choose a resolution.** Click the current value to browse HiDPI and standard modes separately. Star favorites or drag the slider to reveal available steps.
+
+## Install
+
+1. Download the DMG above and drag ScreenArrange to Applications.
+2. Open ScreenArrange and look for the displays icon in the menu bar.
+3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
+
+This build uses an ad hoc signature. macOS may block first launch. Verify the [SHA-256 checksum](https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg.sha256) before proceeding. If you trust the download, use **Open Anyway** in Privacy & Security if available. Updates may require renewed Accessibility access.
+
+## Compatibility
+
+External hardware brightness needs DDC/CI support across the monitor and connection. Software dimming is available as a fallback. Rotation and HiDPI modes depend on the display and Mac. Optional enhanced HiDPI installs a display override with administrator approval and may require reconnecting the display or restarting. Specific modes are not guaranteed.
+
+The interface follows your system language or your selection in Settings. Available in English, Simplified and Traditional Chinese, Japanese, Korean, German, French, Spanish and Brazilian Portuguese.
+
+## Feedback
+
+[Report a problem or suggest a feature](https://github.com/chung4u/ScreenArrange/issues). Include your macOS version, Mac model, monitor and connection type. Remove personal details from screenshots.
+
+ScreenArrange is closed source. This repository hosts product documentation, images and binary releases. GitHub’s automatic source archives contain only the public documentation and images.
