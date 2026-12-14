@@ -35,3 +35,43 @@ body{overflow-wrap:anywhere}
 @media(max-width:360px){header .mini{display:none}.locale{margin-inline-start:auto}}
 .locale[open] #lang,#lang:hover{color:white;background:#273253}
 .picker{background:#f8f9ff}
+
+/* Topic navigation and reading layouts */
+.cards .learn{display:block;margin:-12px auto 22px;color:#304ecc;font-weight:600;font-size:15px}
+.guideLinks{width:min(90%,1060px);margin:82px auto}
+.library{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.library>div{background:#f6f8fd;border-radius:20px;padding:12px 23px}
+.library h3{font-size:19px}
+.library h3 a{color:#304ecc}
+.library a{font-size:15px;line-height:1.55;color:#2d3853}
+.library h3 a{font-size:inherit}
+.library a:last-child{border:0}
+.library a:hover,.cards .learn:hover,.sources a:hover{text-decoration:underline;text-underline-offset:4px}
+.doc .guideLinks,.reading .guideLinks{width:100%;margin:56px 0}
+.doc .library,.reading .library{grid-template-columns:1fr}
+.reading{width:min(90%,1050px);margin:44px auto 84px}
+.intro,.copy{max-width:748px;margin:auto}
+.crumb,.sources{font-size:14px;color:#556079}
+.crumb a,.sources a,.try>a:not(.cta){color:#304ecc}
+.intro h1{font-size:clamp(32px,4vw,50px);line-height:1.22;letter-spacing:-.038em;text-wrap:pretty}
+.intro p{font-size:19px;margin-bottom:14px;color:#384967}
+.intro small{font-size:13px}
+.feature .intro{max-width:none;display:grid;grid-template-columns:1.35fr 1fr;gap:42px;align-items:center;background:linear-gradient(120deg,#f3f6ff,#e1efff 60%,#e6e1ff);border-radius:30px;padding:42px}
+.shot{margin:28px 0;text-align:center}
+.intro .shot{margin:0}
+.shot img{display:block;width:100%;max-width:420px;margin:auto;filter:drop-shadow(0 10px 14px #34446c22)}
+.shot.panel img{max-width:245px}
+.shot figcaption{margin-top:16px;color:#58677c;font-size:13px}
+.copy h2{font-size:clamp(23px,3vw,29px);text-align:left;margin:40px 0 18px}
+.copy ol,.copy ul{padding:0;list-style:none;counter-reset:steps}
+.copy li{position:relative;counter-increment:steps;padding:0 0 0 46px;margin:22px 0}
+.copy li,.copy p{font-size:17px;color:#37465f;line-height:1.9}
+.copy li:before{content:counter(steps);position:absolute;left:0;top:2px;background:#edf2ff;color:#304ecc;text-align:center;border-radius:10px;font-size:15px;font-weight:650;width:30px;height:30px}
+.copy table{border-collapse:collapse;width:100%;text-align:left;color:#304060}
+.copy td,.copy th{border-bottom:1px solid #dde3ef;padding:12px}
+.copy th{background:#f4f7ff}
+.sources{margin:22px 0}
+.try{background:#f3f7ff;border-radius:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 24px;padding:26px 16px;margin:38px auto}
+.try .cta{margin:0}
+.try small{width:100%;text-align:center}
+@media(max-width:850px){.library,.feature .intro{grid-template-columns:1fr}.feature .intro{padding:24px;gap:24px}.reading{margin-top:22px}.intro p{font-size:17px}.copy li{padding-left:38px}.copy li,.copy p{font-size:16px}.guideLinks{margin:56px auto}.copy td,.copy th{padding:10px 6px;font-size:14px}}
