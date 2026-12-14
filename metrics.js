@@ -1,8 +1,9 @@
 (()=>{
- if(location.hostname!=='screenarrange.roylive.com'||navigator.globalPrivacyControl||navigator.doNotTrack==='1'||navigator.webdriver)return
+ if(document.documentElement.dataset.redirecting||location.hostname!=='screenarrange.roylive.com'||navigator.globalPrivacyControl||navigator.doNotTrack==='1'||navigator.webdriver)return
  const params=new URLSearchParams(location.search)
  const tag=x=>/^[\w.-]{1,48}$/.test(x||'')?x.toLowerCase():''
- const ref=document.referrer?new URL(document.referrer).hostname:''
+ let ref=document.referrer?new URL(document.referrer).hostname:''
+ try{ref=sessionStorage.saFrom||ref;sessionStorage.removeItem('saFrom')}catch{}
  const source=tag(params.get('utm_source'))||tag(ref!==location.hostname?ref:'')||'direct'
  const device=/iPhone|iPad|Android/.test(navigator.userAgent)||navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform)?'Mobile':/Mac/.test(navigator.platform)?'Mac':/Win/.test(navigator.platform)?'Windows':'Other'
  let state
@@ -23,8 +24,8 @@
  else if(a.hash==='#install')send('install')
  else if(a.hostname==='github.com')send('github')
  }
- if(e.target.closest('#lang'))send('language')
- if(e.target.closest('summary')&&!e.target.closest('details').open)send('faq')
+ if(e.target.closest('.picker a,#auto'))send('language')
+ if(e.target.closest('#faq summary')&&!e.target.closest('details').open)send('faq')
  const n=Array.from(document.querySelectorAll('.switch button')).indexOf(e.target.closest('button'))
  if(n>=0)send(['desk','portrait','mirror'][n])
  })

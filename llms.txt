@@ -1,0 +1,18 @@
+# ScreenArrange
+
+> Mac menu bar utility for saved display arrangements, monitor brightness and HiDPI selection. Version 1.0 requires Apple silicon and macOS 13 or later. Locally signed, not Apple-notarized. Hardware capability varies. The app has nine UI languages.
+
+## Product
+
+- [English](https://screenarrange.roylive.com/en/)
+- [简体中文](https://screenarrange.roylive.com/)
+- [Release and checksum](https://github.com/chung4u/ScreenArrange/releases/tag/v1.0)
+
+## Guides
+
+- [Mac 如何保存多屏布局，接入外屏后自动切换？](https://screenarrange.roylive.com/guides/display-layouts/)
+- [Mac 如何用键盘调节外接显示器亮度？](https://screenarrange.roylive.com/guides/external-brightness/)
+- [Mac 外屏如何开启 1920 × 1200 HiDPI？](https://screenarrange.roylive.com/guides/hidpi/)
+- [How to save a Mac display layout and reuse it on reconnect](https://screenarrange.roylive.com/en/guides/display-layouts/)
+- [How to control external monitor brightness with a Mac keyboard](https://screenarrange.roylive.com/en/guides/external-brightness/)
+- [How to select 1920 × 1200 HiDPI on an external Mac display](https://screenarrange.roylive.com/en/guides/hidpi/)
