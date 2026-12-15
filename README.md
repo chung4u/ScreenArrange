@@ -3,6 +3,8 @@
 <p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
 <p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg"><strong>Download 1.0 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
 
+[Website](https://screenarrange.roylive.com/en/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+
 **macOS 13 or later · Apple silicon only · Locally signed, not notarized by Apple**
 
 <p align="center"><img src="images/panel.png" width="301" alt="Menu bar controls for two displays"> &nbsp; <img src="images/arrival.png" width="420" alt="Choose Desk or Portrait when a display connects"></p>
