@@ -3,6 +3,8 @@
 <p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
 <p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg"><strong>下载 1.0 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
 
+[官网](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+
 **适用于 Apple 芯片 Mac · macOS 13 及以上 · 本地签名，未经 Apple 公证**
 
 <p align="center"><img src="images/panel.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
