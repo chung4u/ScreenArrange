@@ -1,13 +1,17 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
-<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg"><strong>Download 1.0 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg"><strong>Download 1.1 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
 
 [Website](https://screenarrange.roylive.com/en/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
 **macOS 13 or later · Apple silicon only · Locally signed, not notarized by Apple**
 
 <p align="center"><img src="images/panel.png" width="301" alt="Menu bar controls for two displays"> &nbsp; <img src="images/arrival.png" width="420" alt="Choose Desk or Portrait when a display connects"></p>
+
+## New in 1.1 · Presenter mode
+
+Presenter mode creates a virtual display. Share the ScreenArrange display in your meeting app. Press Control–Option–P to send the front window and Control–Option–B to bring it back. Immersive preview and synchronized pointers are included. Allow Screen Recording and Accessibility when prompted. You may need to renew permissions after updating. Starting with 1.1, choose … → Check for Updates in the menu bar. Confirm the download to verify it against the SHA-256 digest from GitHub. End your presentation and quit the app before manually installing the update.
 
 ## From desk to portrait in one click
 
@@ -25,7 +29,7 @@ Keep your notebook on the left for everyday work. Turn your external monitor upr
 2. Open ScreenArrange and look for the displays icon in the menu bar.
 3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
 
-This build uses an ad hoc signature. macOS may block first launch. Verify the [SHA-256 checksum](https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg.sha256) before proceeding. If you trust the download, use **Open Anyway** in Privacy & Security if available. Updates may require renewed Accessibility access.
+This build uses an ad hoc signature. macOS may block first launch. Verify the [SHA-256 checksum](https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg.sha256) before proceeding. If you trust the download, use **Open Anyway** in Privacy & Security if available. Updates may require renewed Accessibility access.
 
 ## Compatibility
 

@@ -1,13 +1,17 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
-<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg"><strong>下载 1.0 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg"><strong>下载 1.1 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
 
 [官网](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
 **适用于 Apple 芯片 Mac · macOS 13 及以上 · 本地签名，未经 Apple 公证**
 
 <p align="center"><img src="images/panel.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
+
+## 1.1 新增演示者模式
+
+演示者模式可创建独立虚拟屏。在会议软件中选择共享 ScreenArrange 虚拟屏，用 ⌃⌥P 投放当前窗口，⌃⌥B 收回。支持沉浸式预览和双指针同步。请按提示允许屏幕录制和辅助功能，升级后可能需要重新授权。 从 1.1 起，可在菜单栏的「…」中点「检查更新」。确认下载后，应用会核对 GitHub 提供的 SHA-256。请结束演示、退出应用，再打开安装包手动安装。
 
 ## 横屏办公，竖屏阅读
 
@@ -25,7 +29,7 @@
 2. 启动后，在菜单栏点击双屏图标。
 3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
 
-本版本使用本地签名。若 macOS 阻止首次启动，请先核对 [SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.0/ScreenArrange-1.0-arm64.dmg.sha256)。确认信任下载来源后，可在「隐私与安全性」中选择「仍要打开」（若系统提供该选项）。覆盖更新后可能需要重新授权辅助功能。
+本版本使用本地签名。若 macOS 阻止首次启动，请先核对 [SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg.sha256)。确认信任下载来源后，可在「隐私与安全性」中选择「仍要打开」（若系统提供该选项）。覆盖更新后可能需要重新授权辅助功能。
 
 ## 兼容性
 
