@@ -11,6 +11,10 @@
 
 ## 1.1 新增演示者模式
 
+[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 1.1 安装包](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+
+会议软件会共享选定虚拟屏上的所有可见内容。先用测试文档检查接收端画面，收回窗口后记得在会议软件里停止共享。
+
 演示者模式可创建独立虚拟屏。在会议软件中选择共享 ScreenArrange 虚拟屏，用 ⌃⌥P 投放当前窗口，⌃⌥B 收回。支持沉浸式预览和双指针同步。请按提示允许屏幕录制和辅助功能，升级后可能需要重新授权。 从 1.1 起，可在菜单栏的「…」中点「检查更新」。确认下载后，应用会核对 GitHub 提供的 SHA-256。请结束演示、退出应用，再打开安装包手动安装。
 
 ## 横屏办公，竖屏阅读
