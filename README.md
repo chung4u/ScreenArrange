@@ -11,6 +11,10 @@
 
 ## New in 1.1 · Presenter mode
 
+[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 1.1 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+
+Your meeting app shares everything visible on the selected display. Rehearse with a sample document and check the receiving device. After recalling a window, stop sharing in the meeting app.
+
 Presenter mode creates a virtual display. Share the ScreenArrange display in your meeting app. Press Control–Option–P to send the front window and Control–Option–B to bring it back. Immersive preview and synchronized pointers are included. Allow Screen Recording and Accessibility when prompted. You may need to renew permissions after updating. Starting with 1.1, choose … → Check for Updates in the menu bar. Confirm the download to verify it against the SHA-256 digest from GitHub. End your presentation and quit the app before manually installing the update.
 
 ## From desk to portrait in one click
