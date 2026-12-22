@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
-<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg"><strong>Download 1.1 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1.9/ScreenArrange-1.1.9-arm64.dmg"><strong>Download 1.1.9 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
 
 [Website](https://screenarrange.roylive.com/en/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
@@ -9,9 +9,13 @@
 
 <p align="center"><img src="images/panel.png" width="301" alt="Menu bar controls for two displays"> &nbsp; <img src="images/arrival.png" width="420" alt="Choose Desk or Portrait when a display connects"></p>
 
+## New in 1.1.9 · 39 language options
+
+Open Preferences → Language to choose a language or regional variant, or follow your Mac’s language. ScreenArrange remembers your choice.
+
 ## New in 1.1 · Presenter mode
 
-[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 1.1 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 1.1.9 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
 
 Your meeting app shares everything visible on the selected display. Rehearse with a sample document and check the receiving device. After recalling a window, stop sharing in the meeting app.
 
@@ -33,13 +37,11 @@ Keep your notebook on the left for everyday work. Turn your external monitor upr
 2. Open ScreenArrange and look for the displays icon in the menu bar.
 3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
 
-This build uses an ad hoc signature. macOS may block first launch. Verify the [SHA-256 checksum](https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg.sha256) before proceeding. If you trust the download, use **Open Anyway** in Privacy & Security if available. Updates may require renewed Accessibility access.
+This build uses a self-signed certificate. macOS may block first launch. Verify the [SHA-256 checksum](https://github.com/chung4u/ScreenArrange/releases/download/v1.1.9/ScreenArrange-1.1.9-arm64.dmg.sha256) before proceeding. If you trust the download, use **Open Anyway** in Privacy & Security if available. Updates may require renewed Accessibility access.
 
 ## Compatibility
 
 External hardware brightness needs DDC/CI support across the monitor and connection. Software dimming is available as a fallback. Rotation and HiDPI modes depend on the display and Mac. Optional enhanced HiDPI installs a display override with administrator approval and may require reconnecting the display or restarting. Specific modes are not guaranteed.
-
-The interface follows your system language or your selection in Settings. Available in English, Simplified and Traditional Chinese, Japanese, Korean, German, French, Spanish and Brazilian Portuguese.
 
 ## Feedback
 

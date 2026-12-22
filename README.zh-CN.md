@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
-<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg"><strong>下载 1.1 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1.9/ScreenArrange-1.1.9-arm64.dmg"><strong>下载 1.1.9 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
 
 [官网](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
@@ -9,9 +9,13 @@
 
 <p align="center"><img src="images/panel.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
 
+## 1.1.9 新增多语言选择
+
+在「偏好设置 → 语言」中选择 39 种语言及地区选项之一，或跟随系统。应用会记住你的选择。
+
 ## 1.1 新增演示者模式
 
-[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 1.1 安装包](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 1.1.9 安装包](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
 
 会议软件会共享选定虚拟屏上的所有可见内容。先用测试文档检查接收端画面，收回窗口后记得在会议软件里停止共享。
 
@@ -33,13 +37,11 @@
 2. 启动后，在菜单栏点击双屏图标。
 3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
 
-本版本使用本地签名。若 macOS 阻止首次启动，请先核对 [SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.1/ScreenArrange-1.1-arm64.dmg.sha256)。确认信任下载来源后，可在「隐私与安全性」中选择「仍要打开」（若系统提供该选项）。覆盖更新后可能需要重新授权辅助功能。
+本版本使用本地签名。若 macOS 阻止首次启动，请先核对 [SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.1.9/ScreenArrange-1.1.9-arm64.dmg.sha256)。确认信任下载来源后，可在「隐私与安全性」中选择「仍要打开」（若系统提供该选项）。覆盖更新后可能需要重新授权辅助功能。
 
 ## 兼容性
 
 外屏硬件亮度调节需要显示器和连接链路支持 DDC/CI，无法控制硬件时可使用软件调暗。旋转和 HiDPI 档位取决于设备与系统。可选的「增强 HiDPI」需管理员授权写入显示器配置，可能需要重新连接或重启，无法保证特定档位可用。
-
-界面可跟随系统，也可在偏好设置中指定简体中文、繁体中文、英语、日语、韩语、德语、法语、西班牙语或巴西葡萄牙语。
 
 ## 反馈
 
