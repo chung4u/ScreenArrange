@@ -9,6 +9,8 @@
 
 <p align="center"><img src="images/panel.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
 
+[在线检测显示器坏点，无需安装](https://screenarrange.roylive.com/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest)
+
 ## 1.1.11 升级说明
 
 已使用 Developer ID 签名并通过 Apple 公证。1.1.10 可从菜单栏「…」检查更新。如 GitHub 超时或仍在使用 1.1.9 及更早版本，请退出应用，打开 DMG，将 ScreenArrange 拖入「应用程序」并替换。
