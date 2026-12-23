@@ -1,21 +1,25 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
-<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1.9/ScreenArrange-1.1.9-arm64.dmg"><strong>下载 1.1.9 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
+<p align="center"><a href="https://github.com/chung4u/ScreenArrange/releases/download/v1.1.10/ScreenArrange-1.1.10-arm64.dmg"><strong>下载 1.1.10 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
 
 [官网](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
-**适用于 Apple 芯片 Mac · macOS 13 及以上 · 本地签名，未经 Apple 公证**
+**适用于 Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证**
 
 <p align="center"><img src="images/panel.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
 
-## 1.1.9 新增多语言选择
+## 1.1.10 升级说明
+
+已使用 Developer ID 签名并通过 Apple 公证。旧版应用内更新可能提示校验失败。请退出旧版，打开 DMG，将 ScreenArrange 拖入「应用程序」并选择替换。如有提示，请重新授权屏幕录制和辅助功能。
+
+## 39 种语言选项
 
 在「偏好设置 → 语言」中选择 39 种语言及地区选项之一，或跟随系统。应用会记住你的选择。
 
 ## 1.1 新增演示者模式
 
-[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 1.1.9 安装包](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 1.1.10 安装包](https://screenarrange.roylive.com/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
 
 会议软件会共享选定虚拟屏上的所有可见内容。先用测试文档检查接收端画面，收回窗口后记得在会议软件里停止共享。
 
@@ -37,7 +41,7 @@
 2. 启动后，在菜单栏点击双屏图标。
 3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
 
-本版本使用本地签名。若 macOS 阻止首次启动，请先核对 [SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.1.9/ScreenArrange-1.1.9-arm64.dmg.sha256)。确认信任下载来源后，可在「隐私与安全性」中选择「仍要打开」（若系统提供该选项）。覆盖更新后可能需要重新授权辅助功能。
+[下载 SHA-256 校验值](https://github.com/chung4u/ScreenArrange/releases/download/v1.1.10/ScreenArrange-1.1.10-arm64.dmg.sha256)
 
 ## 兼容性
 
