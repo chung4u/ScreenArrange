@@ -9,6 +9,8 @@
 
 <p align="center"><img src="images/panel.png" width="301" alt="Menu bar controls for two displays"> &nbsp; <img src="images/arrival.png" width="420" alt="Choose Desk or Portrait when a display connects"></p>
 
+[Test a new monitor for dead pixels in your browser](https://screenarrange.roylive.com/en/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest)
+
 ## Updating to 1.1.11
 
 Signed with Developer ID and notarized by Apple. In 1.1.10, choose … → Check for Updates. If GitHub times out or you use 1.1.9 or earlier, quit the app and drag ScreenArrange from the DMG into Applications. Choose Replace.
