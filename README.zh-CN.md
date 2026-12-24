@@ -13,6 +13,8 @@
 
 [免费屏幕工具 · 分辨率、帧率、PPI、尺寸对比和纯色检测](https://screenarrange.roylive.com/tools/?utm_source=github&utm_campaign=monitor_tools)
 
+[日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
+
 ## ScreenArrange 2.0
 
 免费版保留布局、亮度与基础分辨率。增强 HiDPI、演示者模式及其虚拟屏需要 Pro。在「管理授权」中可主动试用 14 天，到期不扣款。首发 US$9.99，之后 US$14.99，永久授权可激活两台 Mac，含两年更新。[价格与授权](https://screenarrange.roylive.com/pricing/)
