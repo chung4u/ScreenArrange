@@ -13,6 +13,8 @@
 
 [Free monitor tools · Resolution, frame rate, PPI, size and colour](https://screenarrange.roylive.com/en/tools/?utm_source=github&utm_campaign=monitor_tools)
 
+[日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
+
 ## ScreenArrange 2.0
 
 Layouts, brightness and standard resolutions remain free. Enhanced HiDPI and Presenter Mode with a virtual display now require Pro. Open License for a 14-day trial without automatic charges. US$9.99 at launch, then US$14.99 for a perpetual license on two Macs with two years of updates. [Pricing](https://screenarrange.roylive.com/en/pricing/)
