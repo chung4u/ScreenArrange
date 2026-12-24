@@ -11,6 +11,8 @@
 
 [在线检测显示器坏点，无需安装](https://screenarrange.roylive.com/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest)
 
+[免费屏幕工具 · 分辨率、帧率、PPI、尺寸对比和纯色检测](https://screenarrange.roylive.com/tools/?utm_source=github&utm_campaign=monitor_tools)
+
 ## ScreenArrange 2.0
 
 免费版保留布局、亮度与基础分辨率。增强 HiDPI、演示者模式及其虚拟屏需要 Pro。在「管理授权」中可主动试用 14 天，到期不扣款。首发 US$9.99，之后 US$14.99，永久授权可激活两台 Mac，含两年更新。[价格与授权](https://screenarrange.roylive.com/pricing/)
