@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
-<p align="center"><a href="https://screenarrange.roylive.com/updates/ScreenArrange-2.0.1-arm64.dmg"><strong>下载 2.0.1 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
+<p align="center"><a href="https://screenarrange.roylive.com/updates/ScreenArrange-2.0.2-arm64.dmg"><strong>下载 2.0.2 正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
 
 [官网](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
@@ -15,13 +15,15 @@
 
 [日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
 
-## ScreenArrange 2.0.1
+## ScreenArrange 2.0.2
+
+偏好设置分区显示当前连接和其他显示器组合。可重命名或忘记显示器组合，已保存的布局会保留。快捷键设置新增冲突提示。
 
 菜单栏现在会标明主屏、扩展或镜像。点击屏幕名称旁的调节图标打开高级控制。只有一个匹配方案时，点击右侧「新建方案」即可编辑当前布局。演示者模式的实时预览最高支持每秒 60 帧。
 
 布局、亮度与标准分辨率继续免费。增强 HiDPI、演示者模式及其虚拟屏需要 Pro。可在「许可证」中主动试用 14 天，到期不扣款。永久授权支持两台 Mac，含两年更新。已激活的用户可点击底栏的 **PRO** 管理授权。[价格与授权](https://screenarrange.roylive.com/pricing/)
 
-## 升级到 2.0.1
+## 升级到 2.0.2
 
 已使用 Developer ID 签名并通过 Apple 公证。1.1.10 及以上版本可从菜单栏「…」选择「检查更新」。使用 1.1.9 或更早版本时，请退出应用，打开 DMG，将 ScreenArrange 拖入「应用程序」并替换。
 
@@ -53,7 +55,7 @@
 2. 启动后，在菜单栏点击双屏图标。
 3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
 
-[下载 SHA-256 校验值](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.1-arm64.dmg.sha256)
+[下载 SHA-256 校验值](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.2-arm64.dmg.sha256)
 
 ## 兼容性
 
