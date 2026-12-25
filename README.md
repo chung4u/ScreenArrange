@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
-<p align="center"><a href="https://screenarrange.roylive.com/updates/ScreenArrange-2.0-arm64.dmg"><strong>Download 2.0 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
+<p align="center"><a href="https://screenarrange.roylive.com/updates/ScreenArrange-2.0.1-arm64.dmg"><strong>Download 2.0.1 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
 
 [Website](https://screenarrange.roylive.com/en/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
@@ -15,13 +15,15 @@
 
 [日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
 
-## ScreenArrange 2.0
+## ScreenArrange 2.0.1
 
-Layouts, brightness and standard resolutions remain free. Enhanced HiDPI and Presenter Mode with a virtual display now require Pro. Open License for a 14-day trial without automatic charges. US$9.99 at launch, then US$14.99 for a perpetual license on two Macs with two years of updates. [Pricing](https://screenarrange.roylive.com/en/pricing/)
+The menu now shows which display is primary, extended or mirrored. Click the sliders icon beside a display name for advanced controls. When one layout matches, choose **New layout** beside it to edit the current arrangement. Presenter Mode now previews at up to 60 fps.
 
-## Updating to 2.0
+Layouts, brightness and standard resolutions remain free. Enhanced HiDPI and Presenter Mode with its virtual display require Pro. Open **License** to start a 14-day trial without automatic charges. A perpetual license covers two Macs and includes two years of updates. After activation, click **PRO** in the footer to manage your license. [Pricing](https://screenarrange.roylive.com/en/pricing/)
 
-Signed with Developer ID and notarized by Apple. In 1.1.10 or 1.1.11, choose … → Check for Updates. If GitHub times out or you use 1.1.9 or earlier, quit the app and drag ScreenArrange from the DMG into Applications. Choose Replace.
+## Updating to 2.0.1
+
+Signed with Developer ID and notarized by Apple. In version 1.1.10 or later, choose … → Check for Updates. On 1.1.9 or earlier, quit the app and drag ScreenArrange from the DMG into Applications. Choose Replace.
 
 ## 39 language options
 
@@ -51,7 +53,7 @@ Keep your notebook on the left for everyday work. Turn your external monitor upr
 2. Open ScreenArrange and look for the displays icon in the menu bar.
 3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
 
-[Download SHA-256 checksum](https://screenarrange.roylive.com/updates/ScreenArrange-2.0-arm64.dmg.sha256)
+[Download SHA-256 checksum](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.1-arm64.dmg.sha256)
 
 ## Compatibility
 
