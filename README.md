@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="96" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
 <p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
-<p align="center"><a href="https://screenarrange.roylive.com/updates/ScreenArrange-2.0.2-arm64.dmg"><strong>Download 2.0.2 for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
+<p align="center"><a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download the latest release for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
 
 [Website](https://screenarrange.roylive.com/en/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
@@ -55,7 +55,7 @@ Keep your notebook on the left for everyday work. Turn your external monitor upr
 2. Open ScreenArrange and look for the displays icon in the menu bar.
 3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
 
-[Download SHA-256 checksum](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.2-arm64.dmg.sha256)
+[Download the SHA-256 checksum for 2.0.2 only](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.2-arm64.dmg.sha256)
 
 ## Compatibility
 
