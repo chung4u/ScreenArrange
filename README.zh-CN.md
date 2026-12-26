@@ -15,6 +15,12 @@
 
 [日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
 
+## 外接显示器遇到问题？
+
+USB-C 能充电却没画面，或 4K 只能选 30 Hz？选择症状并回答一个问题，就能查看排查建议。免费使用，无需安装。回答在浏览器内处理。
+
+[English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+
 ## ScreenArrange 2.0.2
 
 偏好设置分区显示当前连接和其他显示器组合。可重命名或忘记显示器组合，已保存的布局会保留。快捷键设置新增冲突提示。

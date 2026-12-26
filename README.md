@@ -15,6 +15,12 @@
 
 [日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
 
+## Troubleshoot your Mac display
+
+USB-C charging but no picture? Stuck at 30 Hz on a 4K monitor? Choose a symptom and answer one question to get a suggested check. The free tool runs in your browser and keeps your answers on the page.
+
+[English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+
 ## ScreenArrange 2.0.2
 
 Preferences now separate the current display from saved setups. Rename or forget a setup without deleting saved layouts. Shortcut settings now flag conflicts.
