@@ -1,82 +1,129 @@
-<p align="center"><img src="images/icon.png" width="96" alt=""></p>
+<p align="center"><img src="images/icon.png" width="80" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
-<p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
-<p align="center"><a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download the latest release for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
+<p align="center">Manage your displays from the Mac menu bar.<br>Switch layouts, adjust brightness and HiDPI scaling, restore windows and present on a virtual display.</p>
+<p align="center">
+  <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download for Mac</strong></a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">Website</a> ·
+  <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a>
+</p>
+<p align="center">Apple silicon only · macOS 13 or later · Notarized by Apple</p>
 
-[Website](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/menu-dark-en.png">
+    <img src="images/menu-en.png" width="285" alt="Menu bar panel with brightness sliders for two displays, Smart Window Memory, Presenter mode and a Desk layout">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/memory-dark-en.png">
+    <img src="images/memory-en.png" width="333" alt="Window positions on two displays with Notes and Preview selected and Mail unchecked">
+  </picture>
+</p>
+<p align="center"><em>Restore Notes and Preview to their own screens. Leave Mail where it is.</em></p>
 
-**macOS 13 or later · Apple silicon only · Notarized by Apple**
+## Features at a glance
 
-<p align="center"><img src="images/panel.png" width="301" alt="Menu bar controls for two displays"> &nbsp; <img src="images/arrival.png" width="420" alt="Choose Desk or Portrait when a display connects"></p>
+| Feature | What you can do | Edition |
+| --- | --- | --- |
+| [Display layouts](https://screenarrange.roylive.com/en/features/display-layouts/) | Save screen positions, the main display, rotation and extended or mirrored mode. Switch with a click or a shortcut. | Free |
+| Reconnect and wake | Set different rules for home and work. Restore a confirmed layout when your Mac wakes. | Free |
+| [Brightness](https://screenarrange.roylive.com/en/features/brightness/) | Adjust one screen, make the brightness keys follow the pointer or change several displays together. | Free |
+| [Resolution and refresh rate](https://screenarrange.roylive.com/en/features/hidpi/) | Try the HiDPI and 1× modes macOS offers and star your favorites. Choose a supported refresh rate. | Free |
+| Mirroring | Check which screens will show your entire desktop before you mirror to a TV or projector. | Free |
+| [Smart Window Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/) | Save the size and position of selected windows. Restore them when you reconnect a monitor, unplug it or wake your Mac. | Pro |
+| Enhanced HiDPI | Install a display override to try additional scaling options on supported external monitors. | Pro |
+| [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Move a window to a virtual display. Keep your notes, a live preview and pointer controls on your Mac. | Pro |
 
-[Test a new monitor for dead pixels in your browser](https://screenarrange.roylive.com/en/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest)
+## Get your workspace back after reconnecting
 
-[Free monitor tools · Resolution, frame rate, PPI, size and colour](https://screenarrange.roylive.com/en/tools/?utm_source=github&utm_campaign=monitor_tools)
+### Save the display layout · Free
 
-[日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
+Open **Manage layouts** (⌃⌥L) and choose **New layout**. Drag the screens to match your desk and double-click the one you want as the main display. Name the layout **Desk**, click **Create & apply** and press Return if prompted to keep it.
 
-## Troubleshoot your Mac display
+If you use your monitor in portrait orientation, save a second layout for **Reading**. Switch between them using the layout cards or assign shortcuts in **Preferences → Shortcuts**. Brightness, resolution and refresh rate are separate from the layout.
 
-USB-C charging but no picture? Stuck at 30 Hz on a 4K monitor? Choose a symptom and answer one question to get a suggested check. The free tool runs in your browser and keeps your answers on the page.
+For each set of displays, choose what happens on reconnect in **Preferences → Display connections**. ScreenArrange can ask each time, reuse the last layout or apply a specific one. You can also enable **Automatically restore layout on wake**.
 
-[English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+### Save window positions · Pro
 
-## ScreenArrange 2.0.6
+Put your notes on the MacBook and a PDF on the external monitor. Open **Smart Window Memory**, select the two windows and check the preview. Choose **This display setup** to reuse their positions across layouts, or **Desk only** to save them just for the active layout.
 
-The first time you open ScreenArrange, the welcome window lets you choose whether to share install and update statistics. If you’re upgrading, ScreenArrange keeps your previous choice. If you haven’t chosen yet, you’ll see a brief invitation once. The layout sidebar no longer shows a sharing prompt.
+Click **Restore Window Positions** to move them back. To restore them automatically next time, turn on **… → Auto-restore Windows** after saving. This is independent of layout recovery on wake. You can undo a move while the arrow is visible and the displays are unchanged.
 
-Sharing is off by default. You can change your choice anytime in **Preferences → Share install and update statistics**.
+> Open your apps and documents first. ScreenArrange can move and resize ordinary windows on a single or extended desktop. Exit full screen, restore minimized windows and end Presenter mode. Window records stay on your Mac and contain no screenshots or plain-text titles.
 
-If you opt in, ScreenArrange reports app versions, days active, installs and update results. Random IDs help count installations and avoid counting the same event twice. Records are kept for up to 90 days. Turning sharing off clears the local ID and unsent reports. [What gets shared](https://screenarrange.roylive.com/en/privacy/#app-statistics)
+## Adjust each display
 
-### [Smart Windows Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/)
+- **Brightness** — Drag a slider or enter a percentage. Option-drag to adjust displays together. Enable **Brightness keys follow the pointer** in **Preferences → Shortcuts** and hold Shift for smaller steps. Hardware control needs DDC/CI support across the connection. Software dimming is available in extended mode.
+- **Scaling** — Expand a display card and click the resolution. On a 4K monitor, try 1920 × 1080 HiDPI for larger text or 2560 × 1440 HiDPI for more space if both are available.
+- **Advanced controls** — Identify a screen, set the main display or change the refresh rate and rotation where supported. In extended mode, use the switch on an external display card to pause or resume its output while another screen stays active.
+- **Enhanced HiDPI** — Pro can install a display override with administrator approval. It affects all displays of the same model and may require a reconnect or restart. Your Mac, monitor and macOS version determine which modes are available.
 
-Open **Smart Window Memory** in the menu bar panel. Choose the windows to save, preview their positions and save them for a display setup or a specific layout. When you reconnect, restore the windows you already have open. Automatic restore is optional. This feature requires Accessibility permission and Pro or an active trial.
+When trying a layout or resolution manually, press **Return** to keep it or **Esc** to revert. By default, ScreenArrange tries to restore the previous setting after 10 seconds without confirmation.
 
-You can check whether your Pro license covers an update before you install it.
+## Share a screen in a room or online
 
-Layouts, brightness and standard resolutions remain free. Smart Windows Memory, enhanced HiDPI and Presenter Mode with its virtual display require Pro. Open **License** to start a 14-day trial without automatic charges. A perpetual license covers two Macs and includes two years of updates. After activation, click **PRO** in the footer to manage your license. [Pricing](https://screenarrange.roylive.com/en/pricing/)
+### TV or projector · Free
 
-## Updating to 2.0.6
+With a MacBook and one external display, open **Advanced controls → Mirror** on the external display. Check the source and destination. Your whole desktop and notifications may appear on the other screen. Choose **Stop mirroring** to return to the previous layout after a temporary session.
 
-Signed with Developer ID and notarized by Apple. In version 1.1.10 or later, choose … → Check for Updates. On 1.1.9 or earlier, quit the app and drag ScreenArrange from the DMG into Applications. Choose Replace.
+### Presenter mode · Pro
 
-## 39 language options
+Keep your notes on your Mac and move your slides to a separate display for the meeting.
 
-Open Preferences → Language to choose a language or regional variant, or follow your Mac’s language. ScreenArrange remembers your choice.
+1. Click **Start** next to **Presenter mode**. In your meeting app, share only the ScreenArrange virtual display.
+2. Click **Choose Window** or press ⌃⌥P to move the front window there. Check the live preview, show the audience pointer or temporarily cover the display.
+3. Press ⌃⌥B to bring the window back. **Stop sharing in the meeting app before you click End presentation.**
 
-## New in 1.1 · Presenter mode
+> The audience sees everything visible on the shared display, including any browser tab you switch to. Bringing a window back or closing the preview can leave sharing active. Rehearse with a sample document and check the view on a second device.
 
-[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 2.0.6 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+## Install and try Pro
 
-Your meeting app shares everything visible on the selected display. Rehearse with a sample document and check the receiving device. After recalling a window, stop sharing in the meeting app.
+Open the [DMG](https://screenarrange.roylive.com/download/ScreenArrange.dmg), drag ScreenArrange to Applications and launch it. Click the displays icon in the menu bar. In **Preferences → Language**, follow the system or choose from 39 languages and regional variants.
 
-Presenter mode creates a virtual display. Share the ScreenArrange display in your meeting app. Press Control–Option–P to send the front window and Control–Option–B to bring it back. Immersive preview and synchronized pointers are included. Allow Screen Recording and Accessibility when prompted. You may need to renew permissions after updating. Starting with 1.1.11, update checks and downloads use the official website first, with GitHub as a fallback. Failed requests retry automatically. The app checks the SHA-256 digest and signing identity before installation.
+Open **License** to start a **14-day Pro trial**. No card is required. When the trial ends, free features remain available and you won't be charged. A one-time purchase covers two Macs and two years of updates. You can keep using covered versions indefinitely. Click **PRO** in the footer to manage an active license. [Pricing and license terms](https://screenarrange.roylive.com/en/pricing/)
 
-## From desk to portrait in one click
+<details>
+<summary>Permissions and privacy</summary>
 
-Keep your notebook on the left for everyday work. Turn your external monitor upright for reading, then select **Portrait** to move it to the left and rotate the desktop. ScreenArrange remembers the arrangement you save for each setup.
+Manage access in **System Settings → Privacy & Security**. Accessibility lets the brightness keys follow the pointer and lets ScreenArrange move windows for Smart Window Memory and Presenter mode. The menu sliders work without it. Screen Recording enables the local presentation preview. You may need to renew permissions after an update.
 
-- **Save a layout.** Choose **+**, drag the screens into place, set the main display and save. Drag layout cards to reorder them.
-- **Reconnect a monitor.** Choose a matching layout or let ScreenArrange reuse your selection next time. The chooser hides after 10 seconds and pauses while you hover.
-- **Try a change.** For a manual layout or resolution trial, press Return to keep it or Esc to restore. By default, the previous setup returns after 10 seconds without confirmation.
-- **Control brightness.** Point at a screen and use the brightness keys. Hold Shift for smaller steps. Option-drag a brightness slider to adjust all displays together.
-- **Choose a resolution.** Click the current value to browse HiDPI and standard modes separately. Star favorites or drag the slider to reveal available steps.
+**Install and update statistics are off by default.** Choose whether to share in the welcome window. Updates keep your choice. If you haven’t chosen yet, you’ll see a one-time invitation. You can change this under **Preferences → Share install and update statistics**.
 
-## Install
+If enabled, ScreenArrange reports app versions, days active, installs and update results. Random installation and event IDs help prevent double counting. Records are kept for up to 90 days. Turning sharing off clears the local ID and unsent reports. [What gets shared](https://screenarrange.roylive.com/en/privacy/#app-statistics)
 
-1. Download the DMG above and drag ScreenArrange to Applications.
-2. Open ScreenArrange and look for the displays icon in the menu bar.
-3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
+</details>
 
-[Download the SHA-256 checksum for 2.0.6 only](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.6-arm64.dmg.sha256)
+<details>
+<summary>Updates and download verification</summary>
 
-## Compatibility
+On 1.1.10 or later, choose **… → Check for Updates**. On 1.1.9 or earlier, quit ScreenArrange, drag the new copy from the DMG to Applications and choose **Replace**. You can check your Pro update coverage before installing.
 
-External hardware brightness needs DDC/CI support across the monitor and connection. Software dimming is available as a fallback. Rotation and HiDPI modes depend on the display and Mac. Optional enhanced HiDPI installs a display override with administrator approval and may require reconnecting the display or restarting. Specific modes are not guaranteed.
+Since 1.1.11, the app checks for updates and downloads them from the official site first, with GitHub as a fallback. It verifies the SHA-256 digest and signing identity before installation. For manual downloads, [verify the latest DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify).
 
-## Feedback
+</details>
 
-[Report a problem or suggest a feature](https://github.com/chung4u/ScreenArrange/issues). Include your macOS version, Mac model, monitor and connection type. Remove personal details from screenshots.
+<details>
+<summary>Back up layouts and share arrangements</summary>
 
-ScreenArrange is closed source. This repository hosts product documentation, images and binary releases. GitHub’s automatic source archives contain only the public documentation and images.
+In **Manage layouts**, use **Export layouts** to create a backup and **Import layouts** to restore it. Backups include display identifiers. To send a layout to someone else, use **Share arrangement** to leave out display identifiers, layout names, shortcuts and window positions.
+
+</details>
+
+## Tools and support
+
+[No signal or stuck at 30 Hz?](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [HiDPI calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Dead pixel test](https://screenarrange.roylive.com/en/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest) · [All browser tools](https://screenarrange.roylive.com/en/tools/?utm_source=github&utm_campaign=monitor_tools) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+
+<details>
+<summary>Browser tools in other languages</summary>
+
+**Display troubleshooting** · [English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+
+**Monitor tests** · [日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
+
+</details>
+
+[Report an issue or suggest a feature](https://github.com/chung4u/ScreenArrange/issues). Include your macOS version, Mac model, monitor and connection type. Remove personal details from screenshots.
+
+ScreenArrange is closed source. This repository hosts product documentation, images and binary releases. GitHub’s automatic source archives contain only public documentation and images.

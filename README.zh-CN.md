@@ -1,82 +1,129 @@
-<p align="center"><img src="images/icon.png" width="96" alt=""></p>
+<p align="center"><img src="images/icon.png" width="80" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
-<p align="center">在 Mac 菜单栏切换多屏布局、调节亮度和选择 HiDPI 分辨率。</p>
-<p align="center"><a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>下载最新正式版</strong></a> · <a href="README.md">English</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a></p>
+<p align="center">从 Mac 菜单栏管理多块显示器。<br>切换布局、调整亮度与 HiDPI 缩放、恢复窗口位置，或用独立虚拟屏演示。</p>
+<p align="center">
+  <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>下载 Mac 版</strong></a> ·
+  <a href="README.md">English</a> ·
+  <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">官网</a> ·
+  <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a>
+</p>
+<p align="center">Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证</p>
 
-[官网](https://screenarrange.roylive.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/zh/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/zh/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/menu-dark-zh.png">
+    <img src="images/menu-zh.png" width="285" alt="菜单栏面板，显示两块屏幕的亮度、智能窗口记忆、演示者模式和办公桌方案">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/memory-dark-zh.png">
+    <img src="images/memory-zh.png" width="333" alt="保存窗口位置的双屏预览，已勾选备忘录和预览，未勾选邮件">
+  </picture>
+</p>
+<p align="center"><em>示例中只勾选了备忘录和预览。恢复时，项目提纲和设计稿各自归位，邮件窗口留在原处。</em></p>
 
-**适用于 Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证**
+## 功能一览
 
-<p align="center"><img src="images/panel-zh.png" width="301" alt="菜单栏双屏控制"> &nbsp; <img src="images/arrival.png" width="420" alt="接入外屏时选择布局"></p>
+| 场景 | 可以做什么 | 版本 |
+| --- | --- | --- |
+| [多屏布局](https://screenarrange.roylive.com/zh/features/display-layouts/) | 保存屏幕相对位置、主屏、旋转方向及扩展或镜像状态，用方案卡片或快捷键切换。 | 免费 |
+| 接屏与唤醒 | 为家里和办公室分别设置接屏规则，唤醒后可自动恢复已确认的布局。 | 免费 |
+| [亮度调节](https://screenarrange.roylive.com/zh/features/brightness/) | 单独调节每块屏幕，让亮度键跟随鼠标，或同时调节多块屏幕。 | 免费 |
+| [分辨率与刷新率](https://screenarrange.roylive.com/zh/features/hidpi/) | 试用并收藏 macOS 已提供的 HiDPI 和 1× 分辨率，选择可用的刷新率。 | 免费 |
+| 镜像投屏 | 接入电视或投影仪后，先确认哪些屏幕会显示整个桌面，再开始镜像。 | 免费 |
+| [智能窗口记忆](https://screenarrange.roylive.com/zh/features/smart-windows-memory/) | 勾选要记住的窗口，预览并保存位置和大小。接屏、拔线或唤醒后可自动归位。 | Pro |
+| 增强 HiDPI | 给支持的外屏安装显示器配置，尝试增加可用的 HiDPI 档位。 | Pro |
+| [演示者模式](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | 将演示窗口移到独立虚拟屏，在 Mac 上查看讲稿、预览观众画面并操作指针。 | Pro |
 
-[在线检测显示器坏点，无需安装](https://screenarrange.roylive.com/zh/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest)
+## 接回外屏后，恢复布局和窗口
 
-[免费屏幕工具 · 分辨率、帧率、PPI、尺寸对比和纯色检测](https://screenarrange.roylive.com/zh/tools/?utm_source=github&utm_campaign=monitor_tools)
+### 保存屏幕排列 · 免费
 
-[日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
+打开「方案管理」（⌃⌥L），点「新建方案」。按桌上的实际位置拖动屏幕，双击其中一块将它设为主屏。命名为「办公桌」，点「创建并应用」，出现倒计时时按回车保留。
 
-## 外接显示器遇到问题？
+如果经常把外屏转成竖屏阅读，可以再存一套「阅读」方案。点击方案卡片即可切换，也可以在「偏好设置 → 快捷键」中分配快捷键。亮度、分辨率和刷新率单独调节，不随方案切换。
 
-USB-C 能充电却没画面，或 4K 只能选 30 Hz？选择症状并回答一个问题，就能查看排查建议。免费使用，无需安装。回答在浏览器内处理。
+在「偏好设置 → 显示器连接」中，为每组屏幕选择接入时的操作。可以每次询问、沿用上次布局或使用指定方案。还可单独开启「唤醒后自动恢复布局」。
 
-[English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+### 记住窗口位置 · Pro
 
-## ScreenArrange 2.0.6
+把项目提纲放在 MacBook 上、设计稿放在外屏。打开「智能窗口记忆」，勾选这两个窗口并查看预览。选「当前屏幕组合通用」，让不同方案共用一份记录。若打算为「阅读」单独安排窗口，就在「办公桌」生效时选「仅限“办公桌”」。
 
-首次启动时，你可以在欢迎窗口选择是否共享安装与更新统计。升级后，ScreenArrange 会保留你原来的选择。如果你之前还没做过选择，只会收到一次简短邀请。布局侧栏已移除统计提示。
+点右侧的「恢复窗口布局」即可手动归位。希望下次接屏时自动归位，请在保存后打开旁边的「…」，开启「自动恢复窗口」。这和唤醒后恢复屏幕布局分开设置。屏幕配置未变且撤销箭头仍可用时，可以撤销移动。
 
-共享默认关闭，你可以随时在「偏好设置」中开启或关闭「共享安装与更新统计」。
+> 请先打开应用和文档。智能窗口记忆适用于单屏或扩展桌面，只恢复能移动和调整大小的普通窗口。请退出全屏、还原最小化的窗口，并结束演示。窗口记录保存在本机，不含截图或明文窗口标题。
 
-开启后，ScreenArrange 会发送应用版本、活跃日期、安装和更新情况。随机生成的安装标识和事件标识用于去重，统计记录最多保留 90 天。关闭共享时，应用会清除本地统计标识和待发送的记录。[查看统计说明](https://screenarrange.roylive.com/zh/privacy/#app-statistics)
+## 调节每一块屏幕
 
-### [智能窗口记忆 · Smart Windows Memory](https://screenarrange.roylive.com/zh/features/smart-windows-memory/)
+- **亮度**　拖动滑块或点击百分比输入数值，按住 Option 拖动可同步调节。在「偏好设置 → 快捷键」开启「亮度键跟随鼠标」后，把指针移到目标外屏再按亮度键，按住 Shift 可微调。硬件调节需要显示器和连接链路支持 DDC/CI，扩展模式下也可用软件调暗。
+- **缩放**　展开显示器卡片，点击分辨率数值。以 4K 屏为例，如果两个档位都可用，选 1920 × 1080 HiDPI 看大字，选 2560 × 1440 HiDPI 放下更多内容。
+- **高级控制**　识别屏幕、切换主屏，或按设备支持情况调整刷新率和旋转方向。扩展模式下，如果还有另一块屏幕在工作，可以用外屏卡片上的开关暂停或恢复输出。
+- **增强 HiDPI**　如果系统缺少想要的档位，可用 Pro 安装额外配置。操作需要管理员授权，会影响同型号显示器，可能需要重连或重启。实际可用档位由 Mac、显示器和系统决定。
 
-在菜单栏点击「智能窗口记忆」，勾选窗口并预览。可为整组显示器保存位置和大小，也可只为当前方案保存。接回外屏后，点击恢复按钮让已打开的窗口归位，或在「…」中开启自动恢复。需要辅助功能权限和 Pro 或有效试用。
+手动试用布局或分辨率时，按 **回车** 保留，按 **Esc** 恢复。默认 10 秒未确认，ScreenArrange 会尝试还原此前的设置。
 
-安装更新前，可查看 Pro 授权是否包含此次更新。
+## 在会议室投屏或在线演示
 
-布局、亮度与标准分辨率继续免费。智能窗口记忆、增强 HiDPI、演示者模式及其虚拟屏需要 Pro。可在「许可证」中主动试用 14 天，到期不扣款。永久授权支持两台 Mac，含两年更新。已激活的用户可点击底栏的 **PRO** 管理授权。[价格与授权](https://screenarrange.roylive.com/zh/pricing/)
+### 电视或投影仪镜像 · 免费
 
-## 升级到 2.0.6
+以 MacBook 接一块外屏为例，在外屏的「高级控制」中选择镜像，先核对画面来源和接收屏幕。整个桌面和通知都可能显示在其他屏幕上。临时投屏结束时，点「结束投屏」可尝试恢复原布局。
 
-已使用 Developer ID 签名并通过 Apple 公证。1.1.10 及以上版本可从菜单栏「…」选择「检查更新」。使用 1.1.9 或更早版本时，请退出应用，打开 DMG，将 ScreenArrange 拖入「应用程序」并替换。
+### 演示者模式 · Pro
 
-## 39 种语言选项
+把讲稿留在本机，将演示材料放到会议软件共享的虚拟屏。
 
-在「偏好设置 → 语言」中选择 39 种语言及地区选项之一，或跟随系统。应用会记住你的选择。
+1. 在「演示者模式」点「开始演示」，在会议软件中只选择共享 ScreenArrange 虚拟屏。
+2. 点「选择窗口」，或按 ⌃⌥P 投放当前窗口。用本机预览检查画面，可显示演示指针或临时遮挡画面。
+3. 按 ⌃⌥B 收回窗口。**先在会议软件里停止共享，再点「结束演示」。**
 
-## 1.1 新增演示者模式
+> 观众能看到虚拟屏上的所有可见内容，切换浏览器标签页也会改变共享画面。收回窗口或关闭预览后，共享仍可能继续。建议先用测试文档在另一台设备上确认观众看到的内容。
 
-[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 2.0.6 安装包](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+## 安装与授权
 
-会议软件会共享选定虚拟屏上的所有可见内容。先用测试文档检查接收端画面，收回窗口后记得在会议软件里停止共享。
+打开 [DMG](https://screenarrange.roylive.com/download/ScreenArrange.dmg)，将 ScreenArrange 拖入「应用程序」。启动后点击菜单栏的双屏图标。在「偏好设置 → 语言」中可跟随系统，或从 39 种语言及地区选项中选择。
 
-演示者模式可创建独立虚拟屏。在会议软件中选择共享 ScreenArrange 虚拟屏，用 ⌃⌥P 投放当前窗口，⌃⌥B 收回。支持沉浸式预览和双指针同步。请按提示允许屏幕录制和辅助功能，升级后可能需要重新授权。 从 1.1.11 起，检查更新和下载均优先访问官网，失败时自动切换至 GitHub 并重试。安装前会核对 SHA-256 和签名身份。
+打开「许可证」即可开启 **14 天 Pro 试用**，无需绑卡，到期不扣款，仍可继续使用免费功能。一次购买可同时激活两台 Mac，含两年更新，授权覆盖的版本可永久使用。激活后点击面板底部的 **PRO** 管理授权。[查看价格与授权](https://screenarrange.roylive.com/zh/pricing/)
 
-## 横屏办公，竖屏阅读
+<details>
+<summary>权限与隐私</summary>
 
-平时把外屏放在 MacBook 右边，阅读长文时把外屏转为竖向、移到左边。提前保存两套方案，之后点一下方案卡片，就能让桌面方向和鼠标跨屏路径与桌上的屏幕位置一致。
+在「系统设置 → 隐私与安全性」中按需授权。「辅助功能」用于亮度键跟随鼠标、智能窗口记忆及投放和收回窗口。菜单栏亮度滑块无需该权限。「屏幕录制」用于在本机预览演示画面。升级后可能需要重新授权。
 
-- **创建方案**　点击「+」，拖动屏幕、指定主屏并保存。拖动卡片可调整顺序。
-- **连接外屏**　接入后选择匹配的方案，也可以勾选下次自动使用。选择窗默认 10 秒后隐藏，鼠标悬停时暂停。
-- **试用与恢复**　手动试用新布局或分辨率时，按回车保留，按 Esc 恢复。默认 10 秒未确认自动恢复，最短可设置为 5 秒。
-- **调节亮度**　鼠标移到目标屏幕后按亮度键，按住 Shift 微调。按住 Option 拖动亮度条，同步调节各屏。
-- **切换分辨率**　点击数值，分别查看 HiDPI 和标准模式。常用档位可加星收藏，拖动滑块时才显示刻度。
+**安装与更新统计默认关闭。** 首次启动时可在欢迎窗口选择是否共享，升级会保留原有选择。还没做过选择的用户会收到一次邀请。随时可以在「偏好设置 → 共享安装与更新统计」中更改。
 
-## 安装与权限
+开启后会发送应用版本、活跃日期、安装和更新情况，使用随机安装标识和事件标识去重。记录最多保留 90 天。关闭时清除本机统计标识和待发送的记录。[查看统计说明](https://screenarrange.roylive.com/zh/privacy/#app-statistics)
 
-1. 下载并打开 DMG，将 ScreenArrange 拖入「应用程序」。
-2. 启动后，在菜单栏点击双屏图标。
-3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
+</details>
 
-[下载仅适用于 2.0.6 的 SHA-256 校验值](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.6-arm64.dmg.sha256)
+<details>
+<summary>升级与安装包校验</summary>
 
-## 兼容性
+1.1.10 及以上版本可在「… → 检查更新」中升级。1.1.9 及更早版本请先退出应用，再从 DMG 拖入「应用程序」并选择「替换」。升级前可查看 Pro 授权是否覆盖新版本。
 
-外屏硬件亮度调节需要显示器和连接链路支持 DDC/CI，无法控制硬件时可使用软件调暗。旋转和 HiDPI 档位取决于设备与系统。可选的「增强 HiDPI」需管理员授权写入显示器配置，可能需要重新连接或重启，无法保证特定档位可用。
+从 1.1.11 起，应用优先从官网检查和下载更新，失败时尝试 GitHub，安装前核对 SHA-256 和签名身份。手动下载可[在浏览器本地校验最新版 DMG](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)。
 
-## 反馈
+</details>
 
-欢迎[提交问题和建议](https://github.com/chung4u/ScreenArrange/issues)。请附上系统版本、Mac 型号、显示器型号及连接方式，截图前请遮挡个人信息。
+<details>
+<summary>备份方案与分享排列</summary>
 
-ScreenArrange 为闭源应用。此仓库仅用于产品介绍、图片和安装包发布。GitHub 自动生成的源码压缩包仅含公开文档和图片。
+在「方案管理」中用「导出方案」备份布局，之后可用「导入方案」恢复。备份包含显示器标识。给别人发送布局时，使用「分享排列」可以省去显示器标识、方案名称、快捷键和窗口位置。
+
+</details>
+
+## 工具与反馈
+
+[外屏无信号或只有 30 Hz？](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [HiDPI 缩放计算器](https://screenarrange.roylive.com/zh/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [坏点检测](https://screenarrange.roylive.com/zh/tools/dead-pixel-test/?utm_source=github&utm_campaign=pixeltest) · [全部在线工具](https://screenarrange.roylive.com/zh/tools/?utm_source=github&utm_campaign=monitor_tools) · [与 BetterDisplay、MonitorControl 对比](https://screenarrange.roylive.com/zh/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+
+<details>
+<summary>更多语言的在线工具</summary>
+
+**外屏故障排查** · [English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+
+**屏幕检测工具** · [日本語](https://screenarrange.roylive.com/ja/tools/?utm_source=github&utm_campaign=tools_ja) · [Deutsch](https://screenarrange.roylive.com/de/tools/?utm_source=github&utm_campaign=tools_de) · [Español](https://screenarrange.roylive.com/es/tools/?utm_source=github&utm_campaign=tools_es)
+
+</details>
+
+[提交问题或建议](https://github.com/chung4u/ScreenArrange/issues)时，请附上 macOS 版本、Mac 型号、显示器型号及连接方式，截图前请遮挡个人信息。
+
+ScreenArrange 是闭源应用。此仓库提供产品说明、图片和安装包。GitHub 自动生成的源码压缩包仅含公开文档和图片。
