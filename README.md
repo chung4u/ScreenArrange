@@ -3,7 +3,7 @@
 <p align="center">Switch display layouts, adjust brightness and choose HiDPI resolutions from your Mac menu bar.</p>
 <p align="center"><a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download the latest release for Apple silicon</strong></a> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a></p>
 
-[Website](https://screenarrange.roylive.com/en/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
+[Website](https://screenarrange.roylive.com/?utm_source=github&utm_medium=referral&utm_campaign=readme_home) · [HiDPI scaling calculator](https://screenarrange.roylive.com/en/features/hidpi/?utm_source=github&utm_medium=referral&utm_campaign=readme_scale#scale) · [Compare with BetterDisplay and MonitorControl](https://screenarrange.roylive.com/en/guides/betterdisplay-vs-monitorcontrol/?utm_source=github&utm_medium=referral&utm_campaign=readme_compare)
 
 **macOS 13 or later · Apple silicon only · Notarized by Apple**
 
@@ -19,17 +19,19 @@
 
 USB-C charging but no picture? Stuck at 30 Hz on a 4K monitor? Choose a symptom and answer one question to get a suggested check. The free tool runs in your browser and keeps your answers on the page.
 
-[English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
+[English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
 
-## ScreenArrange 2.0.2
+## ScreenArrange 2.0.3
 
-Preferences now separate the current display from saved setups. Rename or forget a setup without deleting saved layouts. Shortcut settings now flag conflicts.
+### [Smart Windows Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/)
 
-The menu now shows which display is primary, extended or mirrored. Click the sliders icon beside a display name for advanced controls. When one layout matches, choose **New layout** beside it to edit the current arrangement. Presenter Mode now previews at up to 60 fps.
+Open **Smart Window Memory** in the menu bar panel. Choose the windows to save, preview their positions and save them for a display setup or a specific layout. When you reconnect, restore the windows you already have open. Automatic restore is optional. This feature requires Accessibility permission and Pro or an active trial.
 
-Layouts, brightness and standard resolutions remain free. Enhanced HiDPI and Presenter Mode with its virtual display require Pro. Open **License** to start a 14-day trial without automatic charges. A perpetual license covers two Macs and includes two years of updates. After activation, click **PRO** in the footer to manage your license. [Pricing](https://screenarrange.roylive.com/en/pricing/)
+ScreenArrange also improves display layout recovery after wake and shows whether your Pro license covers an update before you install it.
 
-## Updating to 2.0.2
+Layouts, brightness and standard resolutions remain free. Smart Windows Memory, enhanced HiDPI and Presenter Mode with its virtual display require Pro. Open **License** to start a 14-day trial without automatic charges. A perpetual license covers two Macs and includes two years of updates. After activation, click **PRO** in the footer to manage your license. [Pricing](https://screenarrange.roylive.com/en/pricing/)
+
+## Updating to 2.0.3
 
 Signed with Developer ID and notarized by Apple. In version 1.1.10 or later, choose … → Check for Updates. On 1.1.9 or earlier, quit the app and drag ScreenArrange from the DMG into Applications. Choose Replace.
 
@@ -39,7 +41,7 @@ Open Preferences → Language to choose a language or regional variant, or follo
 
 ## New in 1.1 · Presenter mode
 
-[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 2.0 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 2.0.3 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
 
 Your meeting app shares everything visible on the selected display. Rehearse with a sample document and check the receiving device. After recalling a window, stop sharing in the meeting app.
 
@@ -61,7 +63,7 @@ Keep your notebook on the left for everyday work. Turn your external monitor upr
 2. Open ScreenArrange and look for the displays icon in the menu bar.
 3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
 
-[Download the SHA-256 checksum for 2.0.2 only](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.2-arm64.dmg.sha256)
+[Download the SHA-256 checksum for 2.0.3 only](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.3-arm64.dmg.sha256)
 
 ## Compatibility
 
