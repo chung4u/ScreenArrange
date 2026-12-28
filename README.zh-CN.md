@@ -21,9 +21,11 @@ USB-C 能充电却没画面，或 4K 只能选 30 Hz？选择症状并回答一�
 
 [English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
 
-## ScreenArrange 2.0.4
+## ScreenArrange 2.0.5
 
-使用[演示者模式](https://screenarrange.roylive.com/zh/features/presenter-mode/)时，Mac 自动调节亮度不会再让「选择窗口」列表突然消失。显示器布局变化时，演示屏仍会自动遮挡共享内容。
+现在可以自愿共享安装与更新统计。共享默认关闭，你可以随时在「偏好设置」中开启或关闭「共享安装与更新统计」。
+
+开启后，ScreenArrange 会发送应用版本、活跃日期、安装和更新情况。随机生成的安装标识和事件标识用于去重，统计记录最多保留 90 天。关闭共享时，应用会清除本地统计标识和待发送的记录。[查看统计说明](https://screenarrange.roylive.com/zh/privacy/#app-statistics)
 
 ### [智能窗口记忆 · Smart Windows Memory](https://screenarrange.roylive.com/zh/features/smart-windows-memory/)
 
@@ -33,7 +35,7 @@ USB-C 能充电却没画面，或 4K 只能选 30 Hz？选择症状并回答一�
 
 布局、亮度与标准分辨率继续免费。智能窗口记忆、增强 HiDPI、演示者模式及其虚拟屏需要 Pro。可在「许可证」中主动试用 14 天，到期不扣款。永久授权支持两台 Mac，含两年更新。已激活的用户可点击底栏的 **PRO** 管理授权。[价格与授权](https://screenarrange.roylive.com/zh/pricing/)
 
-## 升级到 2.0.4
+## 升级到 2.0.5
 
 已使用 Developer ID 签名并通过 Apple 公证。1.1.10 及以上版本可从菜单栏「…」选择「检查更新」。使用 1.1.9 或更早版本时，请退出应用，打开 DMG，将 ScreenArrange 拖入「应用程序」并替换。
 
@@ -43,7 +45,7 @@ USB-C 能充电却没画面，或 4K 只能选 30 Hz？选择症状并回答一�
 
 ## 1.1 新增演示者模式
 
-[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 2.0.4 安装包](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+[查看 WPS 投放前后实测截图](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [在浏览器本地校验 2.0.5 安装包](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
 
 会议软件会共享选定虚拟屏上的所有可见内容。先用测试文档检查接收端画面，收回窗口后记得在会议软件里停止共享。
 
@@ -65,7 +67,7 @@ USB-C 能充电却没画面，或 4K 只能选 30 Hz？选择症状并回答一�
 2. 启动后，在菜单栏点击双屏图标。
 3. 使用外屏亮度键时，请在「系统设置 → 隐私与安全性 → 辅助功能」中允许 ScreenArrange。菜单滑块无需此权限。
 
-[下载仅适用于 2.0.4 的 SHA-256 校验值](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.4-arm64.dmg.sha256)
+[下载仅适用于 2.0.5 的 SHA-256 校验值](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.5-arm64.dmg.sha256)
 
 ## 兼容性
 
