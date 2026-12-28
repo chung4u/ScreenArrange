@@ -21,9 +21,11 @@ USB-C charging but no picture? Stuck at 30 Hz on a 4K monitor? Choose a symptom 
 
 [English](https://screenarrange.roylive.com/en/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [简体中文](https://screenarrange.roylive.com/zh/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [日本語](https://screenarrange.roylive.com/ja/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Deutsch](https://screenarrange.roylive.com/de/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check) · [Español](https://screenarrange.roylive.com/es/tools/display-diagnosis/?utm_source=github&utm_medium=referral&utm_campaign=display_check)
 
-## ScreenArrange 2.0.5
+## ScreenArrange 2.0.6
 
-You can now choose whether to share install and update statistics. Sharing is off by default. To change your choice at any time, open **Preferences → Share install and update statistics**.
+The first time you open ScreenArrange, the welcome window lets you choose whether to share install and update statistics. If you’re upgrading, ScreenArrange keeps your previous choice. If you haven’t chosen yet, you’ll see a brief invitation once. The layout sidebar no longer shows a sharing prompt.
+
+Sharing is off by default. You can change your choice anytime in **Preferences → Share install and update statistics**.
 
 If you opt in, ScreenArrange reports app versions, days active, installs and update results. Random IDs help count installations and avoid counting the same event twice. Records are kept for up to 90 days. Turning sharing off clears the local ID and unsent reports. [What gets shared](https://screenarrange.roylive.com/en/privacy/#app-statistics)
 
@@ -35,7 +37,7 @@ You can check whether your Pro license covers an update before you install it.
 
 Layouts, brightness and standard resolutions remain free. Smart Windows Memory, enhanced HiDPI and Presenter Mode with its virtual display require Pro. Open **License** to start a 14-day trial without automatic charges. A perpetual license covers two Macs and includes two years of updates. After activation, click **PRO** in the footer to manage your license. [Pricing](https://screenarrange.roylive.com/en/pricing/)
 
-## Updating to 2.0.5
+## Updating to 2.0.6
 
 Signed with Developer ID and notarized by Apple. In version 1.1.10 or later, choose … → Check for Updates. On 1.1.9 or earlier, quit the app and drag ScreenArrange from the DMG into Applications. Choose Replace.
 
@@ -45,7 +47,7 @@ Open Preferences → Language to choose a language or regional variant, or follo
 
 ## New in 1.1 · Presenter mode
 
-[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 2.0.5 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
+[See the WPS window before and after presenting](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) · [Verify the 2.0.6 DMG locally in your browser](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11#verify)
 
 Your meeting app shares everything visible on the selected display. Rehearse with a sample document and check the receiving device. After recalling a window, stop sharing in the meeting app.
 
@@ -67,7 +69,7 @@ Keep your notebook on the left for everyday work. Turn your external monitor upr
 2. Open ScreenArrange and look for the displays icon in the menu bar.
 3. For external brightness keys, grant ScreenArrange Accessibility access in System Settings → Privacy & Security. The menu sliders work without this permission.
 
-[Download the SHA-256 checksum for 2.0.5 only](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.5-arm64.dmg.sha256)
+[Download the SHA-256 checksum for 2.0.6 only](https://screenarrange.roylive.com/updates/ScreenArrange-2.0.6-arm64.dmg.sha256)
 
 ## Compatibility
 
