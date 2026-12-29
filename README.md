@@ -30,7 +30,7 @@
 | Reconnect and wake | Set different rules for home and work. Restore a confirmed layout when your Mac wakes. | Free |
 | [Brightness](https://screenarrange.roylive.com/en/features/brightness/) | Adjust one screen, make the brightness keys follow the pointer or change several displays together. | Free |
 | [Resolution and refresh rate](https://screenarrange.roylive.com/en/features/hidpi/) | Try the HiDPI and 1× modes macOS offers and star your favorites. Choose a supported refresh rate. | Free |
-| Mirroring | Check which screens will show your entire desktop before you mirror to a TV or projector. | Free |
+| Mirroring | With one external display connected to your MacBook, click Mirror to share your desktop immediately. | Free |
 | [Smart Window Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/) | Save the size and position of selected windows. Restore them when you reconnect a monitor, unplug it or wake your Mac. | Pro |
 | Enhanced HiDPI | Install a display override to try additional scaling options on supported external monitors. | Pro |
 | [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Move a window to a virtual display. Keep your notes, a live preview and pointer controls on your Mac. | Pro |
@@ -39,9 +39,9 @@
 
 ### Save the display layout · Free
 
-Open **Manage layouts** (⌃⌥L) and choose **New layout**. Drag the screens to match your desk and double-click the one you want as the main display. Name the layout **Desk**, click **Create & apply** and press Return if prompted to keep it.
+Open **Layouts** (⌃⌥L) and choose **New Layout**. Name the layout **Desk**, choose the display position and main display, then click **Create & apply**. Press Return if prompted to keep it. For a custom arrangement, choose **Open in editor** first. Drag the screens into place and double-click a screen to make it the main display.
 
-If you use your monitor in portrait orientation, save a second layout for **Reading**. Switch between them using the layout cards or assign shortcuts in **Preferences → Shortcuts**. Brightness, resolution and refresh rate are separate from the layout.
+For a portrait monitor, save a second layout called **Reading**. When you connect the monitor, the display chooser shows up to three layouts in a row. Click one to switch or open **More Layouts** for the rest. You can assign shortcuts in **Preferences → Shortcuts**. Brightness, resolution and refresh rate are separate from the layout.
 
 For each set of displays, choose what happens on reconnect in **Preferences → Display connections**. ScreenArrange can ask each time, reuse the last layout or apply a specific one. You can also enable **Automatically restore layout on wake**.
 
@@ -66,7 +66,7 @@ When trying a layout or resolution manually, press **Return** to keep it or **Es
 
 ### TV or projector · Free
 
-With a MacBook and one external display, open **Advanced controls → Mirror** on the external display. Check the source and destination. Your whole desktop and notifications may appear on the other screen. Choose **Stop mirroring** to return to the previous layout after a temporary session.
+With your MacBook connected to one external display, click **Mirror** in **Layouts** or the **Display Chooser**. Your whole desktop and any visible notifications can appear on the other screen immediately. Click **Stop Mirroring** to restore the previous arrangement. ScreenArrange won’t start mirroring automatically on reconnect.
 
 ### Presenter mode · Pro
 
@@ -107,7 +107,7 @@ Since 1.1.11, the app checks for updates and downloads them from the official si
 <details>
 <summary>Back up layouts and share arrangements</summary>
 
-In **Manage layouts**, use **Export layouts** to create a backup and **Import layouts** to restore it. Backups include display identifiers. To send a layout to someone else, use **Share arrangement** to leave out display identifiers, layout names, shortcuts and window positions.
+In **Layouts**, open **…** to find **Export layouts** and **Import layouts**. Backups include display identifiers. To send an arrangement to someone else, use **Share arrangement** to leave out display identifiers, layout names, shortcuts and window positions.
 
 </details>
 
