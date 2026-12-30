@@ -6,7 +6,7 @@
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">Website</a> ·
   <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a> ·
-  <a href="CHANGELOG.md">What’s new since 2.0</a>
+  <a href="CHANGELOG.md">2.0 highlights</a>
 </p>
 <p align="center">Apple silicon only · macOS 13 or later · Notarized by Apple</p>
 

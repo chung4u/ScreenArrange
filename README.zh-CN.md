@@ -6,7 +6,7 @@
   <a href="README.md">English</a> ·
   <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">官网</a> ·
   <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a> ·
-  <a href="CHANGELOG.md">2.0 以来的主要更新</a>
+  <a href="CHANGELOG.md">2.0 系列主要功能</a>
 </p>
 <p align="center">Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证</p>
 
