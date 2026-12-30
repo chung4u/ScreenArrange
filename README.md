@@ -5,14 +5,15 @@
   <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download for Mac</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">Website</a> ·
-  <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a>
+  <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a> ·
+  <a href="CHANGELOG.md">What’s new since 2.0</a>
 </p>
 <p align="center">Apple silicon only · macOS 13 or later · Notarized by Apple</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/menu-dark-en.png">
-    <img src="images/menu-en.png" width="285" alt="Menu bar panel with brightness sliders for two displays, Smart Window Memory, Presenter mode and a Desk layout">
+    <img src="images/menu-en.png" width="285" alt="Menu bar panel with the new two-display outline, brightness sliders, layout switching, mirroring, Window Memory and Presenter mode">
   </picture>
   &nbsp;
   <picture>

@@ -5,14 +5,15 @@
   <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>下载 Mac 版</strong></a> ·
   <a href="README.md">English</a> ·
   <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">官网</a> ·
-  <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a>
+  <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a> ·
+  <a href="CHANGELOG.md">2.0 以来的主要更新</a>
 </p>
 <p align="center">Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/menu-dark-zh.png">
-    <img src="images/menu-zh.png" width="285" alt="菜单栏面板，显示两块屏幕的亮度、智能窗口记忆、演示者模式和办公桌方案">
+    <img src="images/menu-zh.png" width="285" alt="新版双屏线框菜单面板，包含亮度、布局切换、镜像、窗口记忆和演示者模式">
   </picture>
   &nbsp;
   <picture>
