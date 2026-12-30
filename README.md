@@ -13,12 +13,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/menu-dark-en.png">
-    <img src="images/menu-en.png" width="285" alt="Menu bar panel with the new two-display outline, brightness sliders, layout switching, mirroring, Window Memory and Presenter mode">
+    <img src="images/menu-en.png" width="310" alt="Compact menu bar panel with brightness sliders, layout switching, mirroring, Window Memory and Presenter mode">
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/memory-dark-en.png">
-    <img src="images/memory-en.png" width="333" alt="Window positions on two displays with Notes and Preview selected and Mail unchecked">
+    <img src="images/memory-en.png" width="326" alt="Window positions on two displays with Notes and Preview selected and Mail unchecked">
   </picture>
 </p>
 <p align="center"><em>Restore Notes and Preview to their own screens. Leave Mail where it is.</em></p>
@@ -32,9 +32,9 @@
 | [Brightness](https://screenarrange.roylive.com/en/features/brightness/) | Adjust one screen, make the brightness keys follow the pointer or change several displays together. | Free |
 | [Resolution and refresh rate](https://screenarrange.roylive.com/en/features/hidpi/) | Try the HiDPI and 1× modes macOS offers and star your favorites. Choose a supported refresh rate. | Free |
 | Mirroring | With one external display connected to your MacBook, click Mirror to share your desktop immediately. | Free |
-| [Smart Window Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/) | Save the size and position of selected windows. Restore them when you reconnect a monitor, unplug it or wake your Mac. | Pro |
+| [Smart Window Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/) | Save window positions by display setup or layout. Preview, edit and choose whether to restore each profile automatically. | Pro |
 | Enhanced HiDPI | Install a display override to try additional scaling options on supported external monitors. | Pro |
-| [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Move a window to a virtual display. Keep your notes, a live preview and pointer controls on your Mac. | Pro |
+| [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Share a 720p, 1080p, 2K or 4K virtual display. Preview the output and customize the presentation pointer on your Mac. | Pro |
 
 ## Get your workspace back after reconnecting
 
@@ -48,9 +48,16 @@ For each set of displays, choose what happens on reconnect in **Preferences → 
 
 ### Save window positions · Pro
 
-Put your notes on the MacBook and a PDF on the external monitor. Open **Smart Window Memory**, select the two windows and check the preview. Choose **This display setup** to reuse their positions across layouts, or **Desk only** to save them just for the active layout.
+Put your notes on the MacBook and a PDF on the external monitor. In **Window Memory**, click **Save Window Positions**, select the two windows and check the preview. Choose **This display setup** to reuse their positions across layouts, or **Desk only** to save them just for the active layout.
 
-Click **Restore Window Positions** to move them back. To restore them automatically next time, turn on **… → Auto-restore Windows** after saving. This is independent of layout recovery on wake. You can undo a move while the arrow is visible and the displays are unchanged.
+Select a profile under **Saved profiles** to preview window positions by app. Click **Edit Windows** to adjust them or use **…** to rename or delete the profile. Click **Restore Now** to move matching windows back or turn on **Auto-restore** for this profile.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/profiles-dark-en.png">
+    <img src="images/profiles-en.png" width="700" alt="Three saved profiles in Window Memory with two windows on separate displays in the selected profile">
+  </picture>
+</p>
 
 > Open your apps and documents first. ScreenArrange can move and resize ordinary windows on a single or extended desktop. Exit full screen, restore minimized windows and end Presenter mode. Window records stay on your Mac and contain no screenshots or plain-text titles.
 
@@ -73,9 +80,19 @@ With your MacBook connected to one external display, click **Mirror** in **Layou
 
 Keep your notes on your Mac and move your slides to a separate display for the meeting.
 
-1. Click **Start** next to **Presenter mode**. In your meeting app, share only the ScreenArrange virtual display.
-2. Click **Choose Window** or press ⌃⌥P to move the front window there. Check the live preview, show the audience pointer or temporarily cover the display.
-3. Press ⌃⌥B to bring the window back. **Stop sharing in the meeting app before you click End presentation.**
+1. In **Presenter mode**, choose 720p, 1080p (default), 2K or 4K. Click **Start** and select the matching virtual display in your meeting app, such as **ScreenArrange 4K**.
+2. Click **Choose Window** or press ⌃⌥P to present the front window. Preview the pointer size, click feedback and ring color. Click **?** to toggle the guide or use **Cover** to hide the shared content temporarily.
+3. To set the resolution for your next presentation, click the current resolution in the preview title bar. The live display keeps its resolution.
+4. Press ⌃⌥B to bring the window back. **Stop sharing in the meeting app before you click End presentation.**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/presenter-dark-en.png">
+    <img src="images/presenter-en.png" width="700" alt="4K UHD output at 3840 × 2160 with a 150% pointer and an orange click ring">
+  </picture>
+</p>
+
+2K uses 2560 × 1440 and 4K uses 3840 × 2160. The quality your audience sees depends on your meeting app and connection.
 
 > The audience sees everything visible on the shared display, including any browser tab you switch to. Bringing a window back or closing the preview can leave sharing active. Rehearse with a sample document and check the view on a second device.
 

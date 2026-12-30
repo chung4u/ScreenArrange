@@ -13,12 +13,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/menu-dark-zh.png">
-    <img src="images/menu-zh.png" width="285" alt="新版双屏线框菜单面板，包含亮度、布局切换、镜像、窗口记忆和演示者模式">
+    <img src="images/menu-zh.png" width="310" alt="紧凑的菜单栏面板，包含亮度、布局切换、镜像、窗口记忆和演示者模式">
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/memory-dark-zh.png">
-    <img src="images/memory-zh.png" width="333" alt="保存窗口位置的双屏预览，已勾选备忘录和预览，未勾选邮件">
+    <img src="images/memory-zh.png" width="326" alt="保存窗口位置的双屏预览，已勾选备忘录和预览，未勾选邮件">
   </picture>
 </p>
 <p align="center"><em>示例中只勾选了备忘录和预览。恢复时，项目提纲和设计稿各自归位，邮件窗口留在原处。</em></p>
@@ -32,9 +32,9 @@
 | [亮度调节](https://screenarrange.roylive.com/zh/features/brightness/) | 单独调节每块屏幕，让亮度键跟随鼠标，或同时调节多块屏幕。 | 免费 |
 | [分辨率与刷新率](https://screenarrange.roylive.com/zh/features/hidpi/) | 试用并收藏 macOS 已提供的 HiDPI 和 1× 分辨率，选择可用的刷新率。 | 免费 |
 | 镜像投屏 | MacBook 接一台外屏时，点「镜像」即可立即共享整个桌面。 | 免费 |
-| [智能窗口记忆](https://screenarrange.roylive.com/zh/features/smart-windows-memory/) | 勾选要记住的窗口，预览并保存位置和大小。接屏、拔线或唤醒后可自动归位。 | Pro |
+| [智能窗口记忆](https://screenarrange.roylive.com/zh/features/smart-windows-memory/) | 按屏幕组合或布局保存窗口位置，预览和编辑配置，并为每份配置单独设置自动恢复。 | Pro |
 | 增强 HiDPI | 给支持的外屏安装显示器配置，尝试增加可用的 HiDPI 档位。 | Pro |
-| [演示者模式](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | 将演示窗口移到独立虚拟屏，在 Mac 上查看讲稿、预览观众画面并操作指针。 | Pro |
+| [演示者模式](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | 共享 720p、1080p、2K 或 4K 虚拟屏。在 Mac 上预览画面，调整演示指针和点击光圈。 | Pro |
 
 ## 接回外屏后，恢复布局和窗口
 
@@ -48,9 +48,16 @@
 
 ### 记住窗口位置 · Pro
 
-把项目提纲放在 MacBook 上、设计稿放在外屏。打开「智能窗口记忆」，勾选这两个窗口并查看预览。选「当前屏幕组合通用」，让不同方案共用一份记录。若打算为「阅读」单独安排窗口，就在「办公桌」生效时选「仅限“办公桌”」。
+把项目提纲放在 MacBook 上，设计稿放在外屏。打开「窗口记忆」，点「记住当前窗口布局」，勾选这两个窗口并查看预览。选「当前屏幕组合通用」可让不同布局共用这份记录。若只想在「办公桌」布局中使用，就在该布局生效时选「仅限“办公桌”」。
 
-点右侧的「恢复窗口布局」即可手动归位。希望下次接屏时自动归位，请在保存后打开旁边的「…」，开启「自动恢复窗口」。这和唤醒后恢复屏幕布局分开设置。屏幕配置未变且撤销箭头仍可用时，可以撤销移动。
+在「已存配置」中选择一项，可按应用预览窗口位置。点「编辑窗口」调整窗口，或从「…」重命名、删除配置。点「立即恢复」让匹配的窗口归位，也可以为这份配置开启「自动恢复」。
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/profiles-dark-zh.png">
+    <img src="images/profiles-zh.png" width="700" alt="窗口记忆中的三份配置，已选中「项目设计」，预览显示两块屏幕上各有一个窗口">
+  </picture>
+</p>
 
 > 请先打开应用和文档。智能窗口记忆适用于单屏或扩展桌面，只恢复能移动和调整大小的普通窗口。请退出全屏、还原最小化的窗口，并结束演示。窗口记录保存在本机，不含截图或明文窗口标题。
 
@@ -73,9 +80,19 @@ MacBook 接一台外屏时，在「布局管理」或「接屏浮窗」中点「
 
 把讲稿留在本机，将演示材料放到会议软件共享的虚拟屏。
 
-1. 在「演示者模式」点「开始演示」，在会议软件中只选择共享 ScreenArrange 虚拟屏。
-2. 点「选择窗口」，或按 ⌃⌥P 投放当前窗口。用本机预览检查画面，可显示演示指针或临时遮挡画面。
-3. 按 ⌃⌥B 收回窗口。**先在会议软件里停止共享，再点「结束演示」。**
+1. 在「演示者模式」中选择 720p、1080p（默认）、2K 或 4K。点「开始演示」，在会议软件中共享对应的虚拟屏，例如 **ScreenArrange 4K**。
+2. 点「选择窗口」或按 ⌃⌥P 投放当前窗口。在本机预览画面，试用指针大小、点击反馈和光圈颜色。点「?」可开关引导，临时遮屏可隐藏共享内容。
+3. 要预设下次演示的分辨率，点独立预览窗标题栏上的当前档位。正在进行的演示保持原分辨率。
+4. 按 ⌃⌥B 收回窗口。**先在会议软件里停止共享，再点「结束演示」。**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/presenter-dark-zh.png">
+    <img src="images/presenter-zh.png" width="700" alt="虚拟屏选用 4K UHD，分辨率为 3840 × 2160，指针放大到 150% 并使用橙色点击光圈">
+  </picture>
+</p>
+
+2K 对应 2560 × 1440，4K 对应 3840 × 2160。观众实际看到的清晰度取决于会议软件和网络状况。
 
 > 观众能看到虚拟屏上的所有可见内容，切换浏览器标签页也会改变共享画面。收回窗口或关闭预览后，共享仍可能继续。建议先用测试文档在另一台设备上确认观众看到的内容。
 
