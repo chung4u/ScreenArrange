@@ -1,6 +1,6 @@
 <p align="center"><img src="images/icon.png" width="80" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
-<p align="center">Save and restore display layouts on your Mac.<br>Switch between home and office setups with a shortcut, restore app windows, adjust brightness and HiDPI scaling, or present on a virtual display.</p>
+<p align="center">Manage multiple displays from the Mac menu bar.<br>Restore windows when you reconnect. Choose from more resolutions with Enhanced HiDPI for sharper text.</p>
 <p align="center">
   <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download for Mac</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -9,6 +9,31 @@
   <a href="CHANGELOG.md">2.0 highlights</a>
 </p>
 <p align="center">Apple silicon only · macOS 13 or later · Notarized by Apple</p>
+
+<p align="center">
+  <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_overview#overview"><strong>▶ Watch the 35-second overview</strong></a> ·
+  <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_hidpivideo#hidpivideo">Enhanced HiDPI · 0:12</a>
+</p>
+<p align="center">
+  <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_overview#overview"><img src="images/overview-en.jpg" width="720" alt="Watch the overview. The presenter sees notes on the Mac while the audience sees the slides."></a>
+  <br><em>Recorded in ScreenArrange for Mac. The workspace and text clarity comparison are simulations.</em>
+</p>
+
+## Features at a glance
+
+| Feature | What you can do | Edition |
+| --- | --- | --- |
+| [Display layouts](https://screenarrange.roylive.com/en/features/display-layouts/?utm_source=github&utm_medium=referral&utm_campaign=readme_layouts) | Save screen positions, the main display, rotation and extended or mirrored mode. Switch with a click or a shortcut. | Free |
+| Reconnect and wake | Set different rules for home and work. Restore a confirmed layout when your Mac wakes. | Free |
+| [Brightness](https://screenarrange.roylive.com/en/features/brightness/) | Adjust one screen, make the brightness keys follow the pointer or change several displays together. | Free |
+| [Resolution and refresh rate](https://screenarrange.roylive.com/en/features/hidpi/) | Try the HiDPI and 1× modes macOS offers and star your favorites. Choose a supported refresh rate. | Free |
+| Mirroring | With one external display connected to your MacBook, click Mirror to share your desktop immediately. | Free |
+| [Smart Window Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/) | Save window positions by display setup or layout. Preview, edit and choose whether to restore each profile automatically. | Pro |
+| Enhanced HiDPI | Add more HiDPI resolutions on supported external monitors to keep text sharp at a comfortable size and make room for more windows. | Pro |
+| [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Share a 720p, 1080p, 2K or 4K virtual display. Preview the output and customize the presentation pointer on your Mac. | Pro |
+
+<details>
+<summary>See the menu bar and Window Memory screenshots</summary>
 
 <p align="center">
   <picture>
@@ -23,18 +48,7 @@
 </p>
 <p align="center"><em>Restore Notes and Preview to their own screens. Leave Mail where it is.</em></p>
 
-## Features at a glance
-
-| Feature | What you can do | Edition |
-| --- | --- | --- |
-| [Display layouts](https://screenarrange.roylive.com/en/features/display-layouts/?utm_source=github&utm_medium=referral&utm_campaign=readme_layouts) | Save screen positions, the main display, rotation and extended or mirrored mode. Switch with a click or a shortcut. | Free |
-| Reconnect and wake | Set different rules for home and work. Restore a confirmed layout when your Mac wakes. | Free |
-| [Brightness](https://screenarrange.roylive.com/en/features/brightness/) | Adjust one screen, make the brightness keys follow the pointer or change several displays together. | Free |
-| [Resolution and refresh rate](https://screenarrange.roylive.com/en/features/hidpi/) | Try the HiDPI and 1× modes macOS offers and star your favorites. Choose a supported refresh rate. | Free |
-| Mirroring | With one external display connected to your MacBook, click Mirror to share your desktop immediately. | Free |
-| [Smart Window Memory](https://screenarrange.roylive.com/en/features/smart-windows-memory/) | Save window positions by display setup or layout. Preview, edit and choose whether to restore each profile automatically. | Pro |
-| Enhanced HiDPI | Install a display override to try additional scaling options on supported external monitors. | Pro |
-| [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Share a 720p, 1080p, 2K or 4K virtual display. Preview the output and customize the presentation pointer on your Mac. | Pro |
+</details>
 
 ## How to restore your Mac display arrangement after reconnecting a monitor
 
@@ -68,7 +82,7 @@ Select a profile under **Saved profiles** to preview window positions by app. Cl
 - **Brightness** — Drag a slider or enter a percentage. Option-drag to adjust displays together. Enable **Brightness keys follow the pointer** in **Preferences → Shortcuts** and hold Shift for smaller steps. Hardware control needs DDC/CI support across the connection. Software dimming is available in extended mode.
 - **Scaling** — Expand a display card and click the resolution. On a 4K monitor, try 1920 × 1080 HiDPI for larger text or 2560 × 1440 HiDPI for more space if both are available.
 - **Advanced controls** — Identify a screen, set the main display or change the refresh rate and rotation where supported. In extended mode, use the switch on an external display card to pause or resume its output while another screen stays active.
-- **Enhanced HiDPI** — Pro can install a display override with administrator approval. It affects all displays of the same model and may require a reconnect or restart. Your Mac, monitor and macOS version determine which modes are available.
+- **Enhanced HiDPI** — Enter an even number in **Custom width**. ScreenArrange calculates the height from the aspect ratio. For example, entering 3008 on the 16:9 monitor in the video gives 3008 × 1692. You can try modes that macOS already offers. Adding new modes requires Pro and administrator approval to install a display override. It affects all displays of the same model and may require a reconnect or restart. Available modes depend on your Mac, monitor and macOS version.
 
 When trying a layout or resolution manually, press **Return** to keep it or **Esc** to revert. By default, ScreenArrange tries to restore the previous setting after 10 seconds without confirmation.
 

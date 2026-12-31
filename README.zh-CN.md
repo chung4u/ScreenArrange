@@ -1,6 +1,6 @@
 <p align="center"><img src="images/icon.png" width="80" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
-<p align="center">从 Mac 菜单栏管理多块显示器。<br>切换布局、调整亮度与 HiDPI 缩放、恢复窗口位置，或用独立虚拟屏演示。</p>
+<p align="center">从 Mac 菜单栏管理多块显示器。<br>接回外屏，窗口自动归位。用增强 HiDPI 选择更多分辨率，文字更清晰。</p>
 <p align="center">
   <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>下载 Mac 版</strong></a> ·
   <a href="README.md">English</a> ·
@@ -9,6 +9,31 @@
   <a href="CHANGELOG.md">2.0 系列主要功能</a>
 </p>
 <p align="center">Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证</p>
+
+<p align="center">
+  <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_overview#overview"><strong>▶ 观看 35 秒产品总览</strong></a> ·
+  <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_hidpivideo#hidpivideo">增强 HiDPI · 0:12</a>
+</p>
+<p align="center">
+  <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_overview#overview"><img src="images/overview-zh.jpg" width="720" alt="观看产品总览。Mac 上显示演讲备注，观众只看见共享的幻灯片。"></a>
+  <br><em>视频穿插 ScreenArrange 正式版实录与模拟办公场景。文字清晰度对比为示意。</em>
+</p>
+
+## 功能一览
+
+| 场景 | 可以做什么 | 版本 |
+| --- | --- | --- |
+| [多屏布局](https://screenarrange.roylive.com/zh/features/display-layouts/) | 保存屏幕相对位置、主屏、旋转方向及扩展或镜像状态，用方案卡片或快捷键切换。 | 免费 |
+| 接屏与唤醒 | 为家里和办公室分别设置接屏规则，唤醒后可自动恢复已确认的布局。 | 免费 |
+| [亮度调节](https://screenarrange.roylive.com/zh/features/brightness/) | 单独调节每块屏幕，让亮度键跟随鼠标，或同时调节多块屏幕。 | 免费 |
+| [分辨率与刷新率](https://screenarrange.roylive.com/zh/features/hidpi/) | 试用并收藏 macOS 已提供的 HiDPI 和 1× 分辨率，选择可用的刷新率。 | 免费 |
+| 镜像投屏 | MacBook 接一台外屏时，点「镜像」即可立即共享整个桌面。 | 免费 |
+| [智能窗口记忆](https://screenarrange.roylive.com/zh/features/smart-windows-memory/) | 按屏幕组合或布局保存窗口位置，预览和编辑配置，并为每份配置单独设置自动恢复。 | Pro |
+| 增强 HiDPI | 为支持的外屏添加 HiDPI 分辨率，既看得清文字，又能并排放下更多窗口。 | Pro |
+| [演示者模式](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | 共享 720p、1080p、2K 或 4K 虚拟屏。在 Mac 上预览画面，调整演示指针和点击光圈。 | Pro |
+
+<details>
+<summary>查看菜单栏与窗口记忆截图</summary>
 
 <p align="center">
   <picture>
@@ -23,18 +48,7 @@
 </p>
 <p align="center"><em>示例中只勾选了备忘录和预览。恢复时，项目提纲和设计稿各自归位，邮件窗口留在原处。</em></p>
 
-## 功能一览
-
-| 场景 | 可以做什么 | 版本 |
-| --- | --- | --- |
-| [多屏布局](https://screenarrange.roylive.com/zh/features/display-layouts/) | 保存屏幕相对位置、主屏、旋转方向及扩展或镜像状态，用方案卡片或快捷键切换。 | 免费 |
-| 接屏与唤醒 | 为家里和办公室分别设置接屏规则，唤醒后可自动恢复已确认的布局。 | 免费 |
-| [亮度调节](https://screenarrange.roylive.com/zh/features/brightness/) | 单独调节每块屏幕，让亮度键跟随鼠标，或同时调节多块屏幕。 | 免费 |
-| [分辨率与刷新率](https://screenarrange.roylive.com/zh/features/hidpi/) | 试用并收藏 macOS 已提供的 HiDPI 和 1× 分辨率，选择可用的刷新率。 | 免费 |
-| 镜像投屏 | MacBook 接一台外屏时，点「镜像」即可立即共享整个桌面。 | 免费 |
-| [智能窗口记忆](https://screenarrange.roylive.com/zh/features/smart-windows-memory/) | 按屏幕组合或布局保存窗口位置，预览和编辑配置，并为每份配置单独设置自动恢复。 | Pro |
-| 增强 HiDPI | 给支持的外屏安装显示器配置，尝试增加可用的 HiDPI 档位。 | Pro |
-| [演示者模式](https://screenarrange.roylive.com/zh/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | 共享 720p、1080p、2K 或 4K 虚拟屏。在 Mac 上预览画面，调整演示指针和点击光圈。 | Pro |
+</details>
 
 ## 接回外屏后，恢复布局和窗口
 
@@ -66,7 +80,7 @@
 - **亮度**　拖动滑块或点击百分比输入数值，按住 Option 拖动可同步调节。在「偏好设置 → 快捷键」开启「亮度键跟随鼠标」后，把指针移到目标外屏再按亮度键，按住 Shift 可微调。硬件调节需要显示器和连接链路支持 DDC/CI，扩展模式下也可用软件调暗。
 - **缩放**　展开显示器卡片，点击分辨率数值。以 4K 屏为例，如果两个档位都可用，选 1920 × 1080 HiDPI 看大字，选 2560 × 1440 HiDPI 放下更多内容。
 - **高级控制**　识别屏幕、切换主屏，或按设备支持情况调整刷新率和旋转方向。扩展模式下，如果还有另一块屏幕在工作，可以用外屏卡片上的开关暂停或恢复输出。
-- **增强 HiDPI**　如果系统缺少想要的档位，可用 Pro 安装额外配置。操作需要管理员授权，会影响同型号显示器，可能需要重连或重启。实际可用档位由 Mac、显示器和系统决定。
+- **增强 HiDPI**　在「自定义宽度」中输入偶数，高度会按屏幕比例自动计算。以视频中的 16:9 外屏为例，输入 3008 就能看到 3008 × 1692。只可试用系统已提供的档位。添加新档位需要 Pro 和管理员授权，安装配置会影响同型号显示器，可能需要重连或重启。实际可用档位取决于 Mac、显示器和 macOS 版本。
 
 手动试用布局或分辨率时，按 **回车** 保留，按 **Esc** 恢复。默认 10 秒未确认，ScreenArrange 会尝试还原此前的设置。
 
