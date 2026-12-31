@@ -1,6 +1,6 @@
 <p align="center"><img src="images/icon.png" width="80" alt=""></p>
 <h1 align="center">ScreenArrange</h1>
-<p align="center">Manage your displays from the Mac menu bar.<br>Switch layouts, adjust brightness and HiDPI scaling, restore windows and present on a virtual display.</p>
+<p align="center">Save and restore display layouts on your Mac.<br>Switch between home and office setups with a shortcut, restore app windows, adjust brightness and HiDPI scaling, or present on a virtual display.</p>
 <p align="center">
   <a href="https://screenarrange.roylive.com/download/ScreenArrange.dmg"><strong>Download for Mac</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -27,7 +27,7 @@
 
 | Feature | What you can do | Edition |
 | --- | --- | --- |
-| [Display layouts](https://screenarrange.roylive.com/en/features/display-layouts/) | Save screen positions, the main display, rotation and extended or mirrored mode. Switch with a click or a shortcut. | Free |
+| [Display layouts](https://screenarrange.roylive.com/en/features/display-layouts/?utm_source=github&utm_medium=referral&utm_campaign=readme_layouts) | Save screen positions, the main display, rotation and extended or mirrored mode. Switch with a click or a shortcut. | Free |
 | Reconnect and wake | Set different rules for home and work. Restore a confirmed layout when your Mac wakes. | Free |
 | [Brightness](https://screenarrange.roylive.com/en/features/brightness/) | Adjust one screen, make the brightness keys follow the pointer or change several displays together. | Free |
 | [Resolution and refresh rate](https://screenarrange.roylive.com/en/features/hidpi/) | Try the HiDPI and 1× modes macOS offers and star your favorites. Choose a supported refresh rate. | Free |
@@ -36,7 +36,9 @@
 | Enhanced HiDPI | Install a display override to try additional scaling options on supported external monitors. | Pro |
 | [Presenter mode](https://screenarrange.roylive.com/en/features/presenter-mode/?utm_source=github&utm_medium=referral&utm_campaign=presenter11) | Share a 720p, 1080p, 2K or 4K virtual display. Preview the output and customize the presentation pointer on your Mac. | Pro |
 
-## Get your workspace back after reconnecting
+## How to restore your Mac display arrangement after reconnecting a monitor
+
+If the pointer leaves the wrong edge of your screen, restore the **display layout** first. If the screens are in the right order but your apps opened on the wrong monitor, skip to **Smart Window Memory**.
 
 ### Save the display layout · Free
 
