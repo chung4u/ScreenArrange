@@ -62,6 +62,8 @@ For a portrait monitor, save a second layout called **Reading**. When you connec
 
 For each set of displays, choose what happens on reconnect in **Preferences → Display connections**. ScreenArrange can ask each time, reuse the last layout or apply a specific one. You can also enable **Automatically restore layout on wake**.
 
+**Does your portable monitor change sides?** Save *Travel Left* and *Travel Right* for the same pair of screens and pick one when you plug in. [Set up both layouts and test the pointer crossing](guides/macbook-portable-monitor-left-right.md).
+
 ### Save window positions · Pro
 
 Put your notes on the MacBook and a PDF on the external monitor. In **Window Memory**, click **Save Window Positions**, select the two windows and check the preview. Choose **This display setup** to reuse their positions across layouts, or **Desk only** to save them just for the active layout.
