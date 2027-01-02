@@ -6,7 +6,8 @@
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="https://screenarrange.roylive.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">Website</a> ·
   <a href="https://github.com/chung4u/ScreenArrange/releases">Release notes</a> ·
-  <a href="CHANGELOG.md">2.0 highlights</a>
+  <a href="CHANGELOG.md">2.0 highlights</a> ·
+  <a href="PRESS.md">Press kit</a>
 </p>
 <p align="center">Apple silicon only · macOS 13 or later · Notarized by Apple</p>
 
@@ -95,6 +96,8 @@ When trying a layout or resolution manually, press **Return** to keep it or **Es
 With your MacBook connected to one external display, click **Mirror** in **Layouts** or the **Display Chooser**. Your whole desktop and any visible notifications can appear on the other screen immediately. Click **Stop Mirroring** to restore the previous arrangement. ScreenArrange won’t start mirroring automatically on reconnect.
 
 ### Presenter mode · Pro
+
+[Check what others can see before you share your Mac screen](guides/mac-screen-sharing-privacy-test.md) with a sample slide and a second device.
 
 Keep your notes on your Mac and move your slides to a separate display for the meeting.
 
