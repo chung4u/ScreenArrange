@@ -6,7 +6,8 @@
   <a href="README.md">English</a> ·
   <a href="https://screenarrange.roylive.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_home">官网</a> ·
   <a href="https://github.com/chung4u/ScreenArrange/releases">版本记录</a> ·
-  <a href="CHANGELOG.md">2.0 系列主要功能</a>
+  <a href="CHANGELOG.md">2.0 系列主要功能</a> ·
+  <a href="PRESS.md">媒体资料（英文）</a>
 </p>
 <p align="center">Apple 芯片 Mac · macOS 13 及以上 · 已通过 Apple 公证</p>
 
@@ -93,6 +94,8 @@
 MacBook 接一台外屏时，在「布局管理」或「接屏浮窗」中点「镜像」会立即共享整个桌面，屏幕上的通知也可能被看到。点「结束镜像」会尝试恢复原来的排列。重新接入时，ScreenArrange 不会自动开启镜像。
 
 ### 演示者模式 · Pro
+
+[会前检查观众能看到什么（英文）](guides/mac-screen-sharing-privacy-test.md) · 用一张测试幻灯片和另一台设备，核对讲稿是否出现在共享画面中。
 
 把讲稿留在本机，将演示材料放到会议软件共享的虚拟屏。
 
